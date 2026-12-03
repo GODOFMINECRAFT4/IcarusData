@@ -5077,41 +5077,6 @@
             "bUseActorPooling": true
         },
         {
-            "Name": "Stone_Projectile_Rudimentary",
-            "Behaviour": "/Game/BP/Behaviours/Ballistic/BP_BallisticBehaviour_Base.BP_BallisticBehaviour_Base_C",
-            "Damage": 36,
-            "DamageVariationPercentage": 10,
-            "bCanStealthAttack": false,
-            "bHomingProjectile": false,
-            "bUnbreakableDuringKillCam": false,
-            "Weight": 2,
-            "AllowPickupAfterSettle": false,
-            "PayloadClass": "/Game/BP/Objects/World/Items/BallisticPayloads/BP_Payload_RudimentaryStone.BP_Payload_RudimentaryStone_C",
-            "PayloadDeploymentType": "OnBounceImmediate",
-            "PayloadDeploymentTimerDelay": 0,
-            "BreakChance": 1,
-            "PostDeployLifetime": 5,
-            "CullDistanceSquared": 400000000,
-            "AttachOnHit": false,
-            "ProjectileBounceSettings": {
-                "bBounceAngleAffectsFriction": false,
-                "Bounciness": 0.20000000298023224,
-                "Friction": 0.5,
-                "BounceVelocityStopSimulatingThreshold": 10,
-                "MinFrictionFraction": 0
-            },
-            "RotationFollowsVelocity": false,
-            "AngularRotation": {
-                "Pitch": 5,
-                "Yaw": 5,
-                "Roll": -180
-            },
-            "AudioData": {
-                "FlySound": "/Game/FMOD/Events/SFX/D_Ballistic/SFX_BALLISTIC_ARROW_FLY.SFX_BALLISTIC_ARROW_FLY",
-                "ImpactSound": "/Game/FMOD/Events/SFX/Weapons/Guns/Impacts/SFX_IMPACT_STONE_BULLET.SFX_IMPACT_STONE_BULLET"
-            }
-        },
-        {
             "Name": "Frag_Grenade_Rudimentary",
             "Behaviour": "/Game/BP/Behaviours/Ballistic/BP_BallisticBehaviour_Base.BP_BallisticBehaviour_Base_C",
             "Damage": 20,
@@ -5183,35 +5148,57 @@
             "bIgnorePayloadDeployOverride": true
         },
         {
-            "Name": "Nails_Grenade_Rudimentary",
+            "Name": "PlantMinion_Ranged_Needles",
             "Behaviour": "/Game/BP/Behaviours/Ballistic/BP_BallisticBehaviour_Base.BP_BallisticBehaviour_Base_C",
             "Damage": 10,
             "DamageVariationPercentage": 10,
             "bCanStealthAttack": false,
             "bHomingProjectile": false,
-            "Weight": 0.75,
+            "Weight": 1,
             "AllowPickupAfterSettle": false,
-            "PayloadClass": "/Game/BP/Objects/World/Items/BallisticPayloads/BP_Payload_Rudimentary_Nails.BP_Payload_Rudimentary_Nails_C",
+            "PayloadClass": "/Game/BP/Objects/World/Items/BallisticPayloads/BP_Payload_PlantMinion_Ranged_Needles.BP_Payload_PlantMinion_Ranged_Needles_C",
             "PayloadDeploymentType": "OnBounceImmediate",
-            "PayloadDeploymentTimerDelay": 0,
+            "PayloadDeploymentTimerDelay": 1,
             "BreakChance": 0,
             "PostDeployLifetime": 0.10000000149011612,
-            "CullDistanceSquared": 400000000,
+            "AttachOnHit": false,
             "ProjectileBounceSettings": {
-                "bBounceAngleAffectsFriction": false,
                 "Bounciness": 0.20000000298023224,
                 "Friction": 0.20000000298023224,
-                "BounceVelocityStopSimulatingThreshold": 40,
+                "BounceVelocityStopSimulatingThreshold": 10,
                 "MinTimeBetweenBounces": 0.30000001192092896
             },
-            "VelocityRotationOffset": {
-                "Roll": 5
+            "AudioData": {
+                "FlySound": "/Game/FMOD/Events/SFX/D_Ballistic/SFX_BALLISTIC_SPEAR_FLY.SFX_BALLISTIC_SPEAR_FLY",
+                "ImpactSound": "/Game/FMOD/Events/SFX/Creatures/Movement/PlantMinions/SFX_CRE_PLANT_MINION_FIRE_BALLISTIC.SFX_CRE_PLANT_MINION_FIRE_BALLISTIC"
+            },
+            "bUseActorPooling": true
+        },
+        {
+            "Name": "PlantMinion_Spore_Spores",
+            "Behaviour": "/Game/BP/Behaviours/Ballistic/BP_BallisticBehaviour_Base.BP_BallisticBehaviour_Base_C",
+            "Damage": 10,
+            "DamageVariationPercentage": 10,
+            "bCanStealthAttack": false,
+            "bHomingProjectile": false,
+            "Weight": 1,
+            "AllowPickupAfterSettle": false,
+            "PayloadClass": "/Game/BP/Objects/World/Items/BallisticPayloads/BP_Payload_PlantMinion_Spore_Spores.BP_Payload_PlantMinion_Spore_Spores_C",
+            "PayloadDeploymentType": "OnBounceImmediate",
+            "PayloadDeploymentTimerDelay": 1,
+            "BreakChance": 0,
+            "PostDeployLifetime": 0.10000000149011612,
+            "AttachOnHit": false,
+            "ProjectileBounceSettings": {
+                "Bounciness": 0.20000000298023224,
+                "Friction": 0.20000000298023224,
+                "BounceVelocityStopSimulatingThreshold": 10,
+                "MinTimeBetweenBounces": 0.30000001192092896
             },
             "AudioData": {
-                "FlySound": "/Game/FMOD/Events/SFX/D_Ballistic/SFX_BALLISTIC_GRN_FLY.SFX_BALLISTIC_GRN_FLY",
-                "ImpactSound": "/Game/FMOD/Events/SFX/Weapons/Grenades/SFX_BALLISTIC_GRENADE_IMPACT.SFX_BALLISTIC_GRENADE_IMPACT"
+                "ImpactSound": "/Game/FMOD/Events/SFX/Creatures/Movement/PlantMinions/SFX_CRE_PLANT_SPORE_IMPACT.SFX_CRE_PLANT_SPORE_IMPACT"
             },
-            "DelaySpawningVisibilityTime": 0.05000000074505806
+            "bUseActorPooling": true
         }
     ]
 }

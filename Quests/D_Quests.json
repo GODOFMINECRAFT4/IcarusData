@@ -487,8 +487,8 @@
         {
             "Name": "BW6_Recovery_Recombine",
             "Class": "/Game/BP/Quests/Implementations/Bw6_Recovery/BP_BW6_Recovery_Recombine.BP_BW6_Recovery_Recombine_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"BW6_Recovery_Recombine-Description\", \"Assemble Prototype Components (Crafting Menu)\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"BW6_Recovery_Recombine-InfoText\", \"Look for the \\\"Larkwell Martinez Device\\\" in your crafting menu\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"BW6_Recovery_Recombine-Description\", \"Assemble Prototype Components ([Crafting])\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"BW6_Recovery_Recombine-InfoText\", \"Look for the \\\"Larkwell Martinez Device\\\" in the Crafting Menu ([Crafting])\")",
             "DialogueEvents": {
                 "QuestStart": {
                     "RowName": "FM2RecoveryCraftItem1",
@@ -607,7 +607,7 @@
         {
             "Name": "BW6_Survey_CollectTransmitter",
             "Class": "/Game/BP/Quests/Implementations/Bw6_Survey/BP_BW6_Survey_CollectTransmitter.BP_BW6_Survey_CollectTransmitter_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"BW6_Survey_CollectTransmitter-Description\", \"Collect Uplink Transmitter from Supply Crate\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"BW6_Survey_CollectTransmitter-Description\", \"Collect Uplink Transmitter from Supply Pod\")"
         },
         {
             "Name": "BW6_Survey_DeployTransmitter",
@@ -921,7 +921,7 @@
         {
             "Name": "Oly_Forest_Stockpile_Travel_A",
             "Class": "/Game/BP/Quests/Olympus/Forest/Stockpile/BPQ_Oly_ForesT_Stockpile_Travel_A.BPQ_Oly_ForesT_Stockpile_Travel_A_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_Stockpile_Travel_A-Description\", \"Travel to map Location Alpha ([Map])\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_Stockpile_Travel_A-Description\", \"Travel to Map Location Alpha ([Map])\")",
             "LocationQuery": {
                 "RowName": "T1_Forest_Stockpile_Ship1"
             }
@@ -930,7 +930,7 @@
             "Name": "Oly_Forest_Stockpile_Travel_B",
             "Class": "/Game/BP/Quests/Olympus/Forest/Stockpile/BPQ_Oly_ForesT_Stockpile_Travel_B.BPQ_Oly_ForesT_Stockpile_Travel_B_C",
             "Variation": 1,
-            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_Stockpile_Travel_B-Description\", \"Travel to map Location Beta ([Map])\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_Stockpile_Travel_B-Description\", \"Travel to Map Location Beta ([Map])\")",
             "LocationQuery": {
                 "RowName": "T1_Forest_Stockpile_Ship2"
             }
@@ -1138,7 +1138,8 @@
         {
             "Name": "OLY_Glacier_Expedition_Recombine",
             "Class": "/Game/BP/Quests/Olympus/Glacier/Expedition/BPQ_Glacier_OLY_Expedition_Recombine.BPQ_Glacier_OLY_Expedition_Recombine_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Glacier_Expedition_Recombine-Description\", \"Assemble the device (Crafting Menu)\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Glacier_Expedition_Recombine-Description\", \"Assemble the Device ([Crafting])\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Glacier_Expedition_Recombine-InfoText\", \"Find the \\'Acoustic Cavitation Cannon\\' in the Crafting Menu ([Crafting])\")",
             "DialogueEvents": {
                 "QuestStart": {
                     "RowName": "Expedition2aDeviceExplanation",
@@ -2746,7 +2747,7 @@
         {
             "Name": "OLY_Arctic_Recovery_Combine",
             "Class": "/Game/BP/Quests/Olympus/Arctic/Recovery/BPQ_OLY_Arctic_Recovery_Reassemble.BPQ_OLY_Arctic_Recovery_Reassemble_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Arctic_Recovery_Combine-Description\", \"Assemble the device (Crafting Menu)\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Arctic_Recovery_Combine-Description\", \"Assemble the Device (Crafting Menu) ([Crafting])\")",
             "DialogueEvents": {
                 "QuestStart": {
                     "RowName": "RecoveryCraftItem4b",
@@ -3253,7 +3254,7 @@
             "Name": "OLY_Desert_Construction_Head_To_Location",
             "Class": "/Game/BP/Quests/Common/BPQ_Travel.BPQ_Travel_C",
             "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Head_To_Location-Description\", \"Reach build location ([Map])\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Head_To_Location-InfoText\", \"Search for a nearby cave.\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Head_To_Location-InfoText\", \"Search for a Nearby Cave\")",
             "DialogueEvents": {
                 "QuestEnd": {
                     "RowName": "ConstructionArrive4b",
@@ -3264,29 +3265,29 @@
         {
             "Name": "OLY_Desert_Construction_Forge",
             "Class": "/Game/BP/Quests/Olympus/Desert/Construction/BPQ_OLY_Desert_Construction_Forge.BPQ_OLY_Desert_Construction_Forge_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Forge-Description\", \"Construct a Forge Area\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Forge-Description\", \"Construct a Forge Area Inside the Cave\")"
         },
         {
             "Name": "OLY_Desert_Construction_Electric_Furnace",
             "Class": "/Game/BP/Quests/Olympus/Desert/Construction/BPQ_OLY_Desert_Construction_Electric_Furnace.BPQ_OLY_Desert_Construction_Electric_Furnace_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Electric_Furnace-Description\", \"Construct and power Electric Furnace\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Electric_Furnace-Description\", \"Construct and Power Electric Furnace\")"
         },
         {
             "Name": "OLY_Desert_Construction_Worklamps",
             "Class": "/Game/BP/Quests/Olympus/Desert/Construction/BPQ_OLY_Desert_Construction_Worklamp.BPQ_OLY_Desert_Construction_Worklamp_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Worklamps-Description\", \"Construct and power 2x Worklamps\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Worklamps-InfoText\", \"Can be either Directional or Omni-Directional Worklamp variations.\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Worklamps-Description\", \"Construct and Power Worklamps <Number>({0} / {1})</>  \")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Worklamps-InfoText\", \"Can be Either Directional or Omni-Directional Worklamp Variations\")"
         },
         {
             "Name": "OLY_Desert_Construction_Dehumidifier",
             "Class": "/Game/BP/Quests/Olympus/Desert/Construction/BPQ_OLY_Desert_Construction_Dehumidifier.BPQ_OLY_Desert_Construction_Dehumidifier_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Dehumidifier-Description\", \"Construct and power Electric Dehumidifier\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Dehumidifier-InfoText\", \"Toggle the Dehumidifier on when connected.\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Dehumidifier-Description\", \"Construct and Power Electric Dehumidifier\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Dehumidifier-InfoText\", \"Toggle the Dehumidifier on When Connected\")"
         },
         {
             "Name": "OLY_Desert_Construction_Machining_Bench",
             "Class": "/Game/BP/Quests/Olympus/Desert/Construction/BPQ_OLY_Desert_Construction_Machining_Bench.BPQ_OLY_Desert_Construction_Machining_Bench_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Machining_Bench-Description\", \"Construct Machining Bench\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Desert_Construction_Machining_Bench-Description\", \"Construct a Fabricator\")"
         },
         {
             "Name": "OLY_Desert_Exploration_0",
@@ -3410,7 +3411,7 @@
         {
             "Name": "Common_Travel",
             "Class": "/Game/BP/Quests/Common/BPQ_Travel.BPQ_Travel_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"Common_Travel-Description\", \"Travel to the map Location ([Map])\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Common_Travel-Description\", \"Travel to the Map Location ([Map])\")",
             "bPreloadQuestClass": true
         },
         {
@@ -5303,7 +5304,7 @@
         {
             "Name": "STYX_D_Research_Analyzer_Activate",
             "Class": "/Game/BP/Quests/Styx/D/Research/BPQ_STYX_D_Research_Analyzer_Activate.BPQ_STYX_D_Research_Analyzer_Activate_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_D_Research_Analyzer_Activate-Description\", \"Power the Analyzer and Place the Egg inside\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_D_Research_Analyzer_Activate-Description\", \"Power the Analyzer up First, then Place the Egg inside\")"
         },
         {
             "Name": "STYX_D_Research_Analyzer_Progress",
@@ -5413,7 +5414,7 @@
         {
             "Name": "STYX_E_Expedition_Scan_Travel",
             "Class": "/Game/BP/Quests/Styx/E/Expedition/BPQ_STYX_E_Expedition_Scan_Travel.BPQ_STYX_E_Expedition_Scan_Travel_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_E_Expedition_Scan_Travel-Description\", \"Travel to the map Location ([Map])\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_E_Expedition_Scan_Travel-Description\", \"Travel to the Map Location ([Map])\")"
         },
         {
             "Name": "STYX_E_Expedition_Scan_1",
@@ -5797,7 +5798,7 @@
         {
             "Name": "Common_Travel_Large",
             "Class": "/Game/BP/Quests/Common/BPQ_Travel_Large.BPQ_Travel_Large_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"Common_Travel_Large-Description\", \"Travel to the map Location ([Map])\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Common_Travel_Large-Description\", \"Travel to the Map Location ([Map])\")"
         },
         {
             "Name": "STYX_A_Extermination",
@@ -6546,9 +6547,15 @@
             "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_List_0-Description\", \"Collect ores from inside nearby caves\")"
         },
         {
+            "Name": "OLY_Forest_WS_Stockpile_List_1",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_List.BPQ_OLY_Forest_WS_Stockpile_List_C",
+            "Variation": 2,
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_List_1-Description\", \"Smelt Ores and Stock the Pod\")"
+        },
+        {
             "Name": "OLY_Forest_WS_Stockpile_Ship",
             "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Ship.BPQ_OLY_Forest_WS_Stockpile_Ship_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Ship-Description\", \"Stock pod as requested by Workshop Team\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Ship-Description\", \"Stock the Pod as Requested by the Workshop Team\")"
         },
         {
             "Name": "OLY_Forest_WS_Stockpile_Support",
@@ -6599,11 +6606,56 @@
             "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Stone-Description\", \"<Number>({0} / {1})</> Stone\")"
         },
         {
+            "Name": "OLY_Forest_WS_Stockpile_Iron_Ingot",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Iron_Ingot.BPQ_OLY_Forest_WS_Stockpile_Deposit_Iron_Ingot_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Iron_Ingot-Description\", \"<Number>({0} / {1})</> Iron Ingot\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Iron_Ingot-InfoText\", \"Smelt Ingots by Placing the Ore and Fuel in the Stone Furnace\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Copper_Ingot",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Copper_Ingot.BPQ_OLY_Forest_WS_Stockpile_Deposit_Copper_Ingot_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Copper_Ingot-Description\", \"<Number>({0} / {1})</> Copper Ingot\")"
+        },
+        {
             "Name": "OLY_Forest_WS_Stockpile_Cave",
             "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Cave.BPQ_OLY_Forest_WS_Cave_C",
             "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Cave-Description\", \"Find the blocked entrance of the cave on the right of this gully.\")",
             "LocationQuery": {
                 "RowName": "T1_Forest_WS_Stockpile_Cave"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Cave_Umbrella",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Cave_Umbrella.BPQ_OLY_Forest_WS_Cave_Umbrella_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Cave_Umbrella-Description\", \"Collect Ores from the Cave\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Cave_Umbrella-InfoText\", \"Use Ramps or Ladders for Hard to Reach Ores\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Cave"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Return_Hut",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_TravelToHut.BPQ_OLY_Forest_WS_Stockpile_TravelToHut_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Return_Hut-Description\", \"Return to the Hut to Smelt Ore\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Cave_Top"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Save_Hut",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Save_Hut.BPQ_OLY_Forest_WS_Stockpile_Save_Hut_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Save_Hut-Description\", \"Save the Hut <Number>({0}%)\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Repair_Hut",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Repair_Hut.BPQ_OLY_Forest_WS_Stockpile_Repair_Hut_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Repair_Hut-Description\", \" Repair the Hut <Number>({0}%)</>\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Repair_Hut-InfoText\", \"Use the Hammer to Repair All the Walls\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
             }
         },
         {
@@ -7799,12 +7851,12 @@
         {
             "Name": "STYX_C_Extermination2_KitchenBench",
             "Class": "/Game/BP/Quests/Styx/C/Extermination2/BPQ_STYX_C_Extermination2_KitchenBench.BPQ_STYX_C_Extermination2_KitchenBench_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_C_Extermination2_KitchenBench-Description\", \"Kitchen Bench <Number>({0} / {1})</>\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_C_Extermination2_KitchenBench-Description\", \"Medicine Bench <Number>({0} / {1})</>\")"
         },
         {
             "Name": "STYX_C_Extermination2_Antiparasitic",
             "Class": "/Game/BP/Quests/Styx/C/Extermination2/BPQ_STYX_C_Extermination2_Antiparasitic.BPQ_STYX_C_Extermination2_Antiparasitic_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_C_Extermination2_Antiparasitic-Description\", \"Use Anti-Parasitic Pills.\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_C_Extermination2_Antiparasitic-Description\", \"Use Anti-Parasitic Pills\")"
         },
         {
             "Name": "STYX_C_Extermination2_Bloodthinning",
@@ -9312,7 +9364,7 @@
         {
             "Name": "STYX_A_Research_Nest_Setup_Craft",
             "Class": "/Game/BP/Quests/Styx/A/Research/BPQ_Styx_A_Research_Nest_Setup_Craft.BPQ_Styx_A_Research_Nest_Setup_Craft_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_A_Research_Nest_Setup_Craft-Description\", \"Craft the Kiwi Nests in your crafting menu {0}/{1}\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"STYX_A_Research_Nest_Setup_Craft-Description\", \"Craft the Kiwi Nests in your Crafting Menu ([Crafting]) {0}/{1}\")"
         },
         {
             "Name": "STYX_A_Research_Nest_Setup_Place",
@@ -10494,7 +10546,7 @@
         {
             "Name": "GH_RG_C2_Observe_Scout_Oxite_Deposit",
             "Class": "/Game/BP/Quests/GreatHunts/Rock_Golem/GH_RG_C2/BPQ_GH_RG_C2_Observe_Scout_Oxite_Deposit.BPQ_GH_RG_C2_Observe_Scout_Oxite_Deposit_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_C2_Observe_Scout_Oxite_Deposit-Description\", \"Deposit Sample in the Sinotai Retrieval Pod (M)\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_C2_Observe_Scout_Oxite_Deposit-Description\", \"Deposit Sample in the Sinotai Retrieval Pod ([MAP])\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "GreatHunts"
@@ -10527,7 +10579,7 @@
         {
             "Name": "GH_RG_C2_Observe_Scout_Copper_Deposit",
             "Class": "/Game/BP/Quests/GreatHunts/Rock_Golem/GH_RG_C2/BPQ_GH_RG_C2_Observe_Scout_Copper_Deposit.BPQ_GH_RG_C2_Observe_Scout_Copper_Deposit_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_C2_Observe_Scout_Copper_Deposit-Description\", \"Deposit Sample in the Sinotai Retrieval Pod (M)\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_C2_Observe_Scout_Copper_Deposit-Description\", \"Deposit Sample in the Sinotai Retrieval Pod ([MAP])\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "GreatHunts"
@@ -10560,7 +10612,7 @@
         {
             "Name": "GH_RG_C2_Observe_Scout_Gold_Deposit",
             "Class": "/Game/BP/Quests/GreatHunts/Rock_Golem/GH_RG_C2/BPQ_GH_RG_C2_Observe_Scout_Gold_Deposit.BPQ_GH_RG_C2_Observe_Scout_Gold_Deposit_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_C2_Observe_Scout_Gold_Deposit-Description\", \"Deposit Sample in the Sinotai Retrieval Pod (M)\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_C2_Observe_Scout_Gold_Deposit-Description\", \"Deposit Sample in the Sinotai Retrieval Pod ([MAP])\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "GreatHunts"
@@ -10593,7 +10645,7 @@
         {
             "Name": "GH_RG_C2_Observe_Scout_Exotic_Deposit",
             "Class": "/Game/BP/Quests/GreatHunts/Rock_Golem/GH_RG_C2/BPQ_GH_RG_C2_Observe_Scout_Exotic_Deposit.BPQ_GH_RG_C2_Observe_Scout_Exotic_Deposit_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_C2_Observe_Scout_Exotic_Deposit-Description\", \"Deposit Sample in the Sinotai Retrieval Pod (M)\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_C2_Observe_Scout_Exotic_Deposit-Description\", \"Deposit Sample in the Sinotai Retrieval Pod ([MAP])\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "GreatHunts"
@@ -11860,7 +11912,7 @@
             "Name": "PRO_D_Recovery_Prepare_Craft",
             "Class": "/Game/BP/Quests/Prometheus/D/Recovery/BPQ_PRO_D_Recovery_Prepare_Craft.BPQ_PRO_D_Recovery_Prepare_Craft_C",
             "Description": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Prepare_Craft-Description\", \"Unlock, Craft and pick up a HEAL Device\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Prepare_Craft-InfoText\", \"The HEAL Device is Unlocked on the T3 Tech Tree and Crafted at the Fabricator\")"
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Prepare_Craft-InfoText\", \"The HEAL Device is Unlocked on the T3 Tech Tree and Crafted at the Machining Bench\")"
         },
         {
             "Name": "PRO_D_Recovery_Prepare_Optional",
@@ -12108,7 +12160,7 @@
         {
             "Name": "Common_Travel_Medium",
             "Class": "/Game/BP/Quests/Common/BPQ_Travel_Medium.BPQ_Travel_Medium_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"Common_Travel_Medium-Description\", \"Travel to the map Location ([Map])\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Common_Travel_Medium-Description\", \"Travel to the Map Location ([Map])\")"
         },
         {
             "Name": "PRO_Nullsector_Story",
@@ -18757,7 +18809,7 @@
             "Class": "/Game/BP/Quests/GreatHunts/Ice_Mammoth/GH_IM_O1/BPQ_GH_IM_O1_Craft_Heal.BPQ_GH_IM_O1_Craft_Heal_C",
             "Variation": 1,
             "Description": "NSLOCTEXT(\"D_Quests\", \"ELY_Story_4_Prepare_Heal-Description\", \"Acquire a HEAL Device\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_Story_4_Prepare_Heal-InfoText\", \"The HEAL Device is Unlocked on the T3 Tech Tree and Crafted at the Fabricator\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_Story_4_Prepare_Heal-InfoText\", \"The HEAL Device is Unlocked on the T3 Tech Tree and Crafted at the Machining Bench\")",
             "DialogueEvents": {
                 "QuestEnd": {
                     "RowName": "Ely_MissionFour_2",
@@ -20333,7 +20385,7 @@
         {
             "Name": "OLY_SQ_Farmer_Setup_Collect_Aluminium",
             "Class": "/Game/BP/Quests/NPC/Farmer/BPQ_SQ_Farmer_Setup_Collect_Aluminium.BPQ_SQ_Farmer_Setup_Collect_Aluminium_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Farmer_Setup_Collect_Aluminium-Description\", \"Aluminum Ingot <Number>({0} / {1})</>\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Farmer_Setup_Collect_Aluminium-Description\", \"Aluminium Ingot <Number>({0} / {1})</>\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -20783,7 +20835,7 @@
             "Name": "OLY_SQ_Fisher_Establish_Tools_Heal",
             "Class": "/Game/BP/Quests/GreatHunts/Ice_Mammoth/GH_IM_O1/BPQ_GH_IM_O1_Craft_Heal.BPQ_GH_IM_O1_Craft_Heal_C",
             "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Fisher_Establish_Tools_Heal-Description\", \"Acquire a HEAL Device\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Fisher_Establish_Tools_Heal-InfoText\", \"The HEAL Device is Unlocked on the T3 Tech Tree and Crafted at the Fabricator\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Fisher_Establish_Tools_Heal-InfoText\", \"The HEAL Device is Unlocked on the T3 Tech Tree and Crafted at the Machining Bench\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -21759,7 +21811,7 @@
             "Name": "ELY_SQ_Courier_Craft",
             "Class": "/Game/BP/Quests/Elysium/SideQuests/Courier/BPQ_ELY_SQ_Courier_Craft.BPQ_ELY_SQ_Courier_Craft_C",
             "Description": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Craft-Description\", \"Craft Items to Repair the Drone\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Craft-InfoText\", \"All drone parts can be crafted on the Manufacturer (T5)\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Craft-InfoText\", \"All Drone Parts can be Crafted on the Manufacturer (T5)\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -21800,7 +21852,7 @@
             "Name": "ELY_SQ_Courier_Fix",
             "Class": "/Game/BP/Quests/Elysium/SideQuests/Courier/BPQ_ELY_SQ_Courier_Fix.BPQ_ELY_SQ_Courier_Fix_C",
             "Description": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Fix-Description\", \"Get the UDA Transport Drone Functional\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Fix-InfoText\", \"Remember to bring an Electricity Tool To Jump-Start the Drone\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Fix-InfoText\", \"Remember to bring an Electricity Tool Along with the Power Generator to Jump-Start the Drone\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -21886,7 +21938,7 @@
             "Name": "ELY_SQ_Courier_Fix_Charge_Percent",
             "Class": "/Game/BP/Quests/Elysium/SideQuests/Courier/BPQ_ELY_SQ_Courier_Fix_Charge_Percent.BPQ_ELY_SQ_Courier_Fix_Charge_Percent_C",
             "Description": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Fix_Charge_Percent-Description\", \"Charge <Number>({0}%)</>\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Fix_Charge_Percent-InfoText\", \"Connect the Drone to Power to Provide it Enough Power to Jump-Start it.\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Fix_Charge_Percent-InfoText\", \"Connect the Drone to Power to Provide it Enough Power to Jump-Start It\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -21907,7 +21959,7 @@
             "Name": "ELY_SQ_Courier_Escort",
             "Class": "/Game/BP/Quests/Elysium/SideQuests/Courier/BPQ_ELY_SQ_Courier_Escort.BPQ_ELY_SQ_Courier_Escort_C",
             "Description": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Escort-Description\", \"Escort the UDA Transport Drone to the Forward Base\")",
-            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Escort-InfoText\", \"Be prepared to defend the drone from hostiles\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"ELY_SQ_Courier_Escort-InfoText\", \"Be Prepared to Defend the Drone from Hostiles\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -22709,6 +22761,226 @@
             "DialogueEvents": {
                 "QuestStart": {
                     "RowName": "None",
+                    "DataTableName": "D_Dialogue"
+                }
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_Items",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect.BPQ_Oly_Forest_WS_Stockpile_Collect_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Items-Description\", \"Collect Items Left Behind\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Items-InfoText\", \"Certain Foods, Drinks, and Medicines Will Greatly Assist Mining Endeavors\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_Hammer",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Hammer.BPQ_Oly_Forest_WS_Stockpile_Collect_Hammer_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Hammer-Description\", \"<Number>({0} / {1})</> Repair Hammer\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_Pickaxes",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Pickaxes.BPQ_Oly_Forest_WS_Stockpile_Collect_Pickaxes_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Pickaxes-Description\", \"<Number>({0} / {1})</> Pickaxe\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_OptionalItems",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_OptionalItems.BPQ_Oly_Forest_WS_Stockpile_Collect_OptionalItems_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_OptionalItems-Description\", \"(Optional) Collect Other Items in the Hut\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Craft_Pickaxe",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft_Pickaxe.BPQ_Oly_Forest_WS_Stockpile_Craft_Pickaxe_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Craft_Pickaxe-Description\", \"Craft a Pickaxe\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Craft_Torch",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft_Torch.BPQ_Oly_Forest_WS_Stockpile_Craft_Torch_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Craft_Torch-Description\", \"Craft a Wood Rag Torch\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Craft_Weapon",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft_Weapon.BPQ_Oly_Forest_WS_Stockpile_Craft_Weapon_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Craft_Weapon-Description\", \"(Optional) Craft Any Weapon\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Craft",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft.BPQ_Oly_Forest_WS_Stockpile_Craft_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Craft-Description\", \"Prepare Spelunking Equipment\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Craft-InfoText\", \"Unlock Blueprints ([Tech]) if Needed and Craft in the Crafting Menu ([Crafting]) \")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_Surface_Ore",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Collect_Surface_Ore.BPQ_Oly_Forest_WS_Stockpile_Collect_Surface_Ore_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Surface_Ore-Description\", \"Collect Ores from the Surface\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Surface_Ore-InfoText\", \"Ores are Best Found Near Mountainsides and in Canyons \")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_Stockpile_Ship1"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_Stone",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Collect_Stone.BPQ_OLY_Forest_WS_Stockpile_Collect_Stone_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Stone-Description\", \"Collect Stone <Number>({0} / {1})</>\")"
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_Silica",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Collect_Silica.BPQ_OLY_Forest_WS_Stockpile_Collect_Silica_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Silica-Description\", \"Collect Silica <Number>({0} / {1})</>\")"
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_Sulfur",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Collect_Sulfur.BPQ_OLY_Forest_WS_Stockpile_Collect_Sulfur_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_Sulfur-Description\", \"Collect Sulfur <Number>({0} / {1})</>\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Salt",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt.BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Salt-Description\", \"<Number>({0} / {1})</> Salt\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Sulfur2",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2.BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Sulfur2-Description\", \"<Number>({0} / {1})</> Sulfur\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Silica2",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2.BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Silica2-Description\", \"<Number>({0} / {1})</> Silica Ore\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_List2",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_List2.BPQ_OLY_Forest_WS_Stockpile_List2_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_List2-Description\", \"Collect Surface Ores and Stock the Sinotai Retrieval Pod\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_List_02",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_List2.BPQ_OLY_Forest_WS_Stockpile_List2_C",
+            "Variation": 1,
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_List_02-Description\", \"Collect Ores from Inside Nearby Caves\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_List_12",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_List2.BPQ_OLY_Forest_WS_Stockpile_List2_C",
+            "Variation": 2,
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_List_12-Description\", \"Smelt Ores and Stock the Sinotai Retrieval Pod\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Ship2",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Ship2.BPQ_OLY_Forest_WS_Stockpile_Ship2_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Ship2-Description\", \"Find the Last Prospector\\'s Mining Hut\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Ship_Delivery",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Ship_Delivery.BPQ_OLY_Forest_WS_Stockpile_Ship_Delivery_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Ship_Delivery-Description\", \"Stock the Pod as Requested by the Workshop Team\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile2",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile2.BPQ_OLY_Forest_WS_Stockpile2_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile2-Description\", \"STOCKPILE: Assisted Ore Recovery\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_MapIcon"
+            }
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_HoneyBar",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Honeybar.BPQ_Oly_Forest_WS_Stockpile_Collect_HoneyBar_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_HoneyBar-Description\", \"Collect Honeycomb Bars <Number>({0} / {1})</>\")"
+        },
+        {
+            "Name": "Oly_Forest_WS_Stockpile_Collect_HoneyTea",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_HoneyTea.BPQ_Oly_Forest_WS_Stockpile_Collect_HoneyTea_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_HoneyTea-Description\", \"Collect Honey Tea Waterskin\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"Oly_Forest_WS_Stockpile_Collect_HoneyTea-InfoText\", \"Check the Wall, Crate, and Campfire for Items\")"
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Find_Hut",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Find_Hut_New.BPQ_OLY_Forest_WS_Stockpile_Find_Hut_New_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Find_Hut-Description\", \"Find the Hut at Location Alpha ([Map])\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Hut"
+            },
+            "DialogueEvents": {
+                "QuestEnd": {
+                    "RowName": "Spelunking_Hut_Arrive",
+                    "DataTableName": "D_Dialogue"
+                }
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Loot_Prospector",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector.BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Loot_Prospector-Description\", \"Loot the Fallen Prospector\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Dead_Prospector"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Loot_Prospector_OptionalItems",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector_OptionalItems.BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector_OptionalItems_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Loot_Prospector_OptionalItems-Description\", \"(Optional) Loot Other Items\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Dead_Prospector"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Loot_Prospector_Loot_Prospector_Pickaxe",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Pickaxes.BPQ_Oly_Forest_WS_Stockpile_Collect_Pickaxes_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Loot_Prospector_Loot_Prospector_Pickaxe-Description\", \"<Number>({0} / {1})</> Iron Pickaxe\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Dead_Prospector"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Loot_Prospector_Loot_Prospector_Backpack",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Backpack.BPQ_Oly_Forest_WS_Stockpile_Collect_Backpack_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Loot_Prospector_Loot_Prospector_Backpack-Description\", \"<Number>({0} / {1})</> Backpack\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Dead_Prospector"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Cave2",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Cave_2.BPQ_OLY_Forest_WS_Cave_2_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Cave2-Description\", \"Find the Entrance to the Cave Outside of the Hut\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Cave"
+            }
+        },
+        {
+            "Name": "OLY_Forest_WS_Stockpile_Cave_Bottom",
+            "Class": "/Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom.BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Cave_Bottom-Description\", \"Explore the Cave\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_Forest_WS_Stockpile_Cave_Bottom-InfoText\", \"Recent Tremors May Have Caused a Cave-In, Mine Through the Stone to Gain Access\")",
+            "LocationQuery": {
+                "RowName": "T1_Forest_WS_Stockpile_Cave_Top"
+            },
+            "DialogueEvents": {
+                "QuestEnd": {
+                    "RowName": "Spelunking_Dead_Prospector",
                     "DataTableName": "D_Dialogue"
                 }
             }

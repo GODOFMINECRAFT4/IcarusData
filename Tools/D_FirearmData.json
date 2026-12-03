@@ -3167,7 +3167,7 @@
                 },
                 "ThirdPersonAnimData": {
                     "Idle": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_MAL_RifleUpToDwn.3RD_CHA_MAL_RifleUpToDwn",
-                    "Aim": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_MAL_RifleAimUpToDwn.3RD_CHA_MAL_RifleAimUpToDwn",
+                    "Aim": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_MAL_CrossbowAimShootF.3RD_CHA_MAL_CrossbowAimShootF",
                     "Fire": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_RifleShoot_BS.3RD_CHA_RifleShoot_BS",
                     "AimFire": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_RifleAimShoot_BS.3RD_CHA_RifleAimShoot_BS",
                     "ReloadMontage": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_RifleReload_Chambered.3RD_CHA_RifleReload_Chambered"
@@ -3213,19 +3213,19 @@
                 "SkeletalItemAnimData": {
                     "Idle": "/Game/ASS/WEP/SK_GUN_HuntingRifle/SK_GUN_HuntingRifleIdle.SK_GUN_HuntingRifleIdle",
                     "Aim": "/Game/ASS/WEP/SK_GUN_HuntingRifle/SK_GUN_HuntingRifleIdle.SK_GUN_HuntingRifleIdle",
-                    "Fire": "/Game/ASS/WEP/SK_GUN_HuntingRifle/SK_GUN_HuntingRifleShoot_Montage.SK_GUN_HuntingRifleShoot_Montage",
-                    "AimFire": "/Game/ASS/WEP/SK_GUN_HuntingRifle/SK_GUN_HuntingRifleShoot_Montage.SK_GUN_HuntingRifleShoot_Montage",
-                    "Reload": "/Game/ASS/WEP/SK_GUN_HuntingRifle/SK_GUN_HuntingRifleReloadStart_Montage_Chambered.SK_GUN_HuntingRifleReloadStart_Montage_Chambered"
+                    "Fire": "/Game/ASS/WEP/SK_GUN_Flamethrower_SML/SK_GUN_Legendary_Launcher_Shoot_Montage.SK_GUN_Legendary_Launcher_Shoot_Montage",
+                    "AimFire": "/Game/ASS/WEP/SK_GUN_Flamethrower_SML/SK_GUN_Legendary_Launcher_Shoot_Montage.SK_GUN_Legendary_Launcher_Shoot_Montage",
+                    "Reload": "/Game/ASS/WEP/SK_GUN_Flamethrower_SML/SK_GUN_Legendary_Launcher_Reload_Chambered_Montage.SK_GUN_Legendary_Launcher_Reload_Chambered_Montage"
                 },
                 "FirstPersonAnimData": {
                     "Idle": "/Game/ASS/CHA/1ST/1ST_NewRig/1ST_CHA_Flamethrower_Idle.1ST_CHA_Flamethrower_Idle",
-                    "Aim": "/Game/ASS/CHA/1ST/1ST_NewRig/1ST_CHA_RifleAimIdle.1ST_CHA_RifleAimIdle",
+                    "Aim": "/Game/ASS/CHA/1ST/1ST_NewRig/1ST_CHA_LauncherAimIdle.1ST_CHA_LauncherAimIdle",
                     "Fire": "/Game/ASS/CHA/1ST/1ST_NewRig/1ST_CHA_Launcher_Shoot_Montage.1ST_CHA_Launcher_Shoot_Montage",
                     "Reload": "/Game/ASS/CHA/1ST/1ST_NewRig/1ST_CHA_Launcher_Reload_Lower_Chambered.1ST_CHA_Launcher_Reload_Lower_Chambered"
                 },
                 "ThirdPersonAnimData": {
                     "Idle": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_SlugLauncher_Idle_Test.3RD_CHA_SlugLauncher_Idle_Test",
-                    "Aim": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_MAL_RifleAimUpToDwn.3RD_CHA_MAL_RifleAimUpToDwn",
+                    "Aim": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_MAL_LauncherAimIdle.3RD_CHA_MAL_LauncherAimIdle",
                     "Fire": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_LauncherShoot_BS.3RD_CHA_LauncherShoot_BS",
                     "AimFire": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_RifleAimShoot_BS.3RD_CHA_RifleAimShoot_BS",
                     "ReloadMontage": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_RifleReload_Chambered.3RD_CHA_RifleReload_Chambered"
@@ -3423,6 +3423,57 @@
                 "RowName": "SMG_Rifle"
             },
             "WeaponLoudness": 3
+        },
+        {
+            "Name": "Paint_Brush",
+            "HipAccuracy": {
+                "X": 0.10000000149011612,
+                "Y": 0.10000000149011612
+            },
+            "AimAccuracy": {
+                "X": 0.10000000149011612,
+                "Y": 0.10000000149011612
+            },
+            "LaunchForce": 600,
+            "ChargeData": {
+                "ChargeSpeed": 0
+            },
+            "VisualData": {
+                "PreviewItemAttachSocket3P": "R_prop_00",
+                "FireShake": "BlueprintGeneratedClass'/Game/BP/CameraShake/Weapons/CS_AssaultRifle_Fire.CS_AssaultRifle_Fire_C'",
+                "FireShakeCrouchScale": 0.4000000059604645,
+                "VisualRecoil": 0,
+                "AimFOVMultiplier": 0.8999999761581421,
+                "SkeletalItemAnimData": {
+                    "Fire": "/Game/ASS/WEP/SK_GUN_Sub_Machine/ANI_GUN_Sub_Machine_Fire_Anim_Montage.ANI_GUN_Sub_Machine_Fire_Anim_Montage",
+                    "AimFire": "/Game/ASS/WEP/SK_GUN_Sub_Machine/ANI_GUN_Sub_Machine_Fire_Anim_Montage.ANI_GUN_Sub_Machine_Fire_Anim_Montage",
+                    "Reload": "/Game/ASS/WEP/SK_GUN_Sub_Machine/ANI_GUN_Sub_Machine_Reload_Montage.ANI_GUN_Sub_Machine_Reload_Montage"
+                },
+                "FirstPersonAnimData": {
+                    "Idle": "/Game/ASS/CHA/1ST/1ST_NewRig/1ST_CHA_1HWEPIdle.1ST_CHA_1HWEPIdle"
+                },
+                "ThirdPersonAnimData": {
+                    "Idle": "/Game/ASS/CHA/Human/3RD/Animations/3RD_CHA_MAL_1HWeaponIdle.3RD_CHA_MAL_1HWeaponIdle"
+                }
+            },
+            "RecoilAmount": {
+                "X": 1.600000023841858,
+                "Y": 2
+            },
+            "ValidAmmoTypes": {
+                "RowName": "AllPaint"
+            },
+            "AmmoCapacity": 100,
+            "ReloadTime": 0.10000000149011612,
+            "AudioData": {
+                "RowName": "Paint_Brush"
+            },
+            "WeaponLoudness": 1,
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "DangerousHorizons"
+                }
+            }
         }
     ]
 }

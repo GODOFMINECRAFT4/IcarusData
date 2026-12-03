@@ -3261,7 +3261,7 @@
                 "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
                 "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
                 "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-                "(Value=\"BaseCharacterMass_+\")": 500,
+                "(Value=\"BaseCharacterMass_+\")": 100,
                 "(Value=\"BaseHealthRegenDelay_+\")": 2,
                 "(Value=\"BaseNPCAttackRadius_+\")": 500,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
@@ -5514,7 +5514,9 @@
                 "(Value=\"BaseMovementSpeed_+\")": 80,
                 "(Value=\"BaseExplosiveDamageResistance_%\")": -50,
                 "(Value=\"BaseAttacksCauseBluntTrauma_%\")": 75,
-                "(Value=\"BaseProjectileDamageResistance_+%\")": 50
+                "(Value=\"BaseProjectileDamageResistance_+%\")": 50,
+                "(Value=\"BaseProjectileDamageResistance_%\")": 25,
+                "(Value=\"\")": 0
             },
             "Health": "CurveFloat'/Game/Data/AI/Curves/C_FlightlessTankHealth.C_FlightlessTankHealth'",
             "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_FlightlessTankMeleeDamage.C_FlightlessTankMeleeDamage'",
@@ -6540,7 +6542,7 @@
                 "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
                 "(Value=\"BaseAIPerceptionMaxAge_+\")": 5,
                 "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-                "(Value=\"BaseAIPerceptionSightRadius_+\")": 1000,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 10000,
                 "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 32000,
                 "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 130,
                 "(Value=\"BaseAIPerceptionSoundRadius_+\")": 3000,
@@ -6687,7 +6689,7 @@
                 "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
                 "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1500,
                 "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 200,
-                "(Value=\"BaseCharacterMass_+\")": 100,
+                "(Value=\"BaseCharacterMass_+\")": 75,
                 "(Value=\"BaseNPCAttackRadius_+\")": 500,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
                 "(Value=\"BaseHealthRegenDelay_+\")": 2,
@@ -6700,6 +6702,14 @@
             },
             "Health": "CurveFloat'/Game/Data/AI/Curves/C_CrabHealth.C_CrabHealth'",
             "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_CrabMeleeDamage.C_CrabMeleeDamage'",
+            "CustomStats": [
+                {
+                    "Stat": {
+                        "Value": "BaseAttacksCausePoison_%"
+                    },
+                    "Curve": "CurveFloat'/Game/Data/AI/Curves/C_CrabPoisonChance.C_CrabPoisonChance'"
+                }
+            ],
             "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
         },
         {
@@ -6718,7 +6728,7 @@
                 "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
                 "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
                 "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-                "(Value=\"BaseCharacterMass_+\")": 500,
+                "(Value=\"BaseCharacterMass_+\")": 50,
                 "(Value=\"BaseHealthRegenDelay_+\")": 2,
                 "(Value=\"BaseNPCAttackRadius_+\")": 500,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
@@ -6766,20 +6776,29 @@
                 "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
                 "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
                 "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-                "(Value=\"BaseCharacterMass_+\")": 450,
+                "(Value=\"BaseCharacterMass_+\")": 1000,
                 "(Value=\"BaseHealthRegenDelay_+\")": 2,
-                "(Value=\"BaseGOAPActionWanderMinDistance_+\")": 250,
-                "(Value=\"BaseGOAPActionWanderMaxDistance_+\")": 850,
+                "(Value=\"BaseGOAPActionWanderMinDistance_+\")": 750,
+                "(Value=\"BaseGOAPActionWanderMaxDistance_+\")": 1500,
                 "(Value=\"BaseMaximumFood_+\")": 100,
                 "(Value=\"BaseMaximumWater_+\")": 100,
                 "(Value=\"BaseFoodConsumptionPerHour_+\")": 1200,
                 "(Value=\"BaseWaterConsumptionPerHour_+\")": 0,
                 "(Value=\"BaseFrostDamageResistance_+%\")": -100,
                 "(Value=\"BaseElectricDamageResistance_%\")": -50,
-                "(Value=\"BasePoisonResistance_%\")": 50
+                "(Value=\"BasePoisonResistance_%\")": 50,
+                "(Value=\"BaseImmobiliseResistance_%\")": 75
             },
             "Health": "CurveFloat'/Game/Data/AI/Curves/C_DinoLargeHealth.C_DinoLargeHealth'",
             "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_DinoLargeMeleeDamage.C_DinoLargeMeleeDamage'",
+            "CustomStats": [
+                {
+                    "Stat": {
+                        "Value": "BaseAttacksCauseHemorrhage_%"
+                    },
+                    "Curve": "CurveFloat'/Game/Data/AI/Curves/C_DinoAfflictionChance.C_DinoAfflictionChance'"
+                }
+            ],
             "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_GenericExperience.C_GenericExperience'"
         },
         {
@@ -6860,19 +6879,27 @@
                 "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
                 "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1500,
                 "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 200,
-                "(Value=\"BaseCharacterMass_+\")": 100,
+                "(Value=\"BaseCharacterMass_+\")": 125,
                 "(Value=\"BaseNPCAttackRadius_+\")": 500,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
                 "(Value=\"BaseHealthRegenDelay_+\")": 2,
                 "(Value=\"BaseSlowResistance_%\")": 10,
                 "(Value=\"BaseImmobiliseResistance_%\")": 10,
-                "(Value=\"BaseMovementSpeed_+\")": 150,
+                "(Value=\"BaseMovementSpeed_+\")": 95,
                 "(Value=\"BasePoisonDamageResistance_%\")": 50,
                 "(Value=\"BaseFireDamageResistance_%\")": -100,
                 "(Value=\"BaseGOAPActionAnchoredWanderDistance_+\")": 2500
             },
             "Health": "CurveFloat'/Game/Data/AI/Curves/C_CrabHealth_Parent.C_CrabHealth_Parent'",
             "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_CrabMeleeDamage_Parent.C_CrabMeleeDamage_Parent'",
+            "CustomStats": [
+                {
+                    "Stat": {
+                        "Value": "BaseAttacksCausePoison_%"
+                    },
+                    "Curve": "CurveFloat'/Game/Data/AI/Curves/C_CrabPoisonChance.C_CrabPoisonChance'"
+                }
+            ],
             "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
         },
         {
@@ -7003,6 +7030,8 @@
                 "(Value=\"BaseFireDamageResistance_%\")": -50,
                 "(Value=\"BaseFrostDamageResistance_%\")": 50
             },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_StorcaJungleHealth.C_StorcaJungleHealth'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_StorcaJungleMeleeDamage.C_StorcaJungleMeleeDamage'",
             "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
         },
         {
@@ -7077,6 +7106,8 @@
                 "(Value=\"BaseFireDamageResistance_%\")": -50,
                 "(Value=\"BaseFrostDamageOverTime_+%\")": -50
             },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_JungleHunterHealth.C_JungleHunterHealth'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_JungleHunterMeleeDamage.C_JungleHunterMeleeDamage'",
             "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
         },
         {
@@ -7132,8 +7163,8 @@
                 "(Value=\"BaseHealthRegenDelay_+\")": 2,
                 "(Value=\"BaseFrostDamageResistance_%\")": 75
             },
-            "Health": "CurveFloat'/Game/Data/AI/Curves/C_TundraMonkeyHealth.C_TundraMonkeyHealth'",
-            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_TundraMonkeyMeleeDamage.C_TundraMonkeyMeleeDamage'",
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_JungleMonkeyHealth.C_JungleMonkeyHealth'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_JungleMonkeyMeleeDamage.C_JungleMonkeyMeleeDamage'",
             "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
         },
         {
@@ -7180,7 +7211,7 @@
                 "(Value=\"BaseFrostDamageResistance_%\")": -50,
                 "(Value=\"BaseElectricDamageResistance_%\")": -50,
                 "(Value=\"BaseProjectileDamageResistance_+%\")": 33,
-                "(Value=\"BaseFireDamageResistance_%\")": 100
+                "(Value=\"BaseFireDamageResistance_%\")": -50
             },
             "Health": "CurveFloat'/Game/Data/AI/Curves/C_GiantBeetleHealth.C_GiantBeetleHealth'",
             "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_GiantBeetleMeleeDamage.C_GiantBeetleMeleeDamage'",
@@ -7191,7 +7222,7 @@
             "Base": {
                 "(Value=\"BaseMeleeDamage_+\")": 70,
                 "(Value=\"BaseMaximumHealth_+\")": 300,
-                "(Value=\"BaseNPCStompAttackRadius_+\")": 1000,
+                "(Value=\"BaseNPCAttackRadius_+\")": 1500,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
                 "(Value=\"CanNPCDamageVoxels_?\")": 1,
                 "(Value=\"BaseMiningRadius_+\")": 500,
@@ -7207,7 +7238,7 @@
             "Base": {
                 "(Value=\"BaseMeleeDamage_+\")": 70,
                 "(Value=\"BaseMaximumHealth_+\")": 300,
-                "(Value=\"BaseNPCStompAttackRadius_+\")": 1000,
+                "(Value=\"BaseNPCAttackRadius_+\")": 1000,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
                 "(Value=\"CanNPCDamageVoxels_?\")": 1,
                 "(Value=\"BaseMiningRadius_+\")": 500,
@@ -7223,7 +7254,7 @@
             "Base": {
                 "(Value=\"BaseMeleeDamage_+\")": 70,
                 "(Value=\"BaseMaximumHealth_+\")": 300,
-                "(Value=\"BaseNPCStompAttackRadius_+\")": 1000,
+                "(Value=\"BaseNPCAttackRadius_+\")": 500,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
                 "(Value=\"CanNPCDamageVoxels_?\")": 1,
                 "(Value=\"BaseMiningRadius_+\")": 500,
@@ -7288,7 +7319,7 @@
                 "(Value=\"BaseNPCAttackRadius_+\")": 200,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
                 "(Value=\"BaseHealthRegenDelay_+\")": 2,
-                "(Value=\"BaseMovementSpeed_+\")": 50,
+                "(Value=\"BaseMovementSpeed_+\")": 145,
                 "(Value=\"BaseGOAPMotivationHungerIncreaseRatePerMinute_+\")": 500,
                 "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 250,
                 "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 0,
@@ -7340,31 +7371,302 @@
                 "(Value=\"BaseSwimSpeed_+\")": 300,
                 "(Value=\"BaseHealthRegenPerMinute_+\")": 50,
                 "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 3000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4000,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseCharacterMass_+\")": 800,
+                "(Value=\"BaseNPCAttackRadius_+\")": 500,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"CanNPCDamageVoxels_?\")": 1,
+                "(Value=\"BaseMiningRadius_+\")": 100,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 33,
+                "(Value=\"BaseImmobiliseResistance_%\")": 33,
+                "(Value=\"BaseMovementSpeed_+\")": 300
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_GroundDragonHealth.C_GroundDragonHealth'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_GroundDragonMeleeDamage.C_GroundDragonMeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
+        },
+        {
+            "Name": "Koala_Sheep",
+            "Base": {
+                "(Value=\"BaseMovementSpeed_+\")": 120,
+                "(Value=\"BaseSwimSpeed_+\")": 150,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 10,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseCharacterMass_+\")": 175,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseFrostDamageResistance_%\")": 75,
+                "(Value=\"BaseFoodConsumptionPerHour_+\")": 60,
+                "(Value=\"BaseWaterConsumptionPerHour_+\")": 120,
+                "(Value=\"BaseFallDamageResistance_%\")": 60,
+                "(Value=\"BaseFireDamageResistance_%\")": -50
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_KoalaSheepHealth.C_KoalaSheepHealth'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_GenericExperience.C_GenericExperience'"
+        },
+        {
+            "Name": "Flightless_Tank_Geothermal",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 300,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 50,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 6000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 6750,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseCharacterMass_+\")": 1000,
+                "(Value=\"BaseNPCAttackRadius_+\")": 650,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"CanNPCDamageVoxels_?\")": 1,
+                "(Value=\"BaseMiningRadius_+\")": 100,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 75,
+                "(Value=\"BaseImmobiliseResistance_%\")": 100,
+                "(Value=\"BaseMovementSpeed_+\")": 80,
+                "(Value=\"BaseExplosiveDamageResistance_%\")": -50,
+                "(Value=\"BaseAttacksCauseBluntTrauma_%\")": 75,
+                "(Value=\"BaseProjectileDamageResistance_+%\")": 50,
+                "(Value=\"BaseProjectileDamageResistance_%\")": 25,
+                "(Value=\"\")": 0
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_FlightlessTankGeothermalHealth.C_FlightlessTankGeothermalHealth'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_FlightlessTankGeothermalMeleeDamage.C_FlightlessTankGeothermalMeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
+        },
+        {
+            "Name": "DragonFly_Geothermal",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 300,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 50,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
                 "(Value=\"BaseMaximumFallDamage_%\")": 0,
                 "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
                 "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
                 "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
                 "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-                "(Value=\"BaseAIPerceptionSightRadius_+\")": 30000,
-                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 40000,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 3000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 3750,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseCharacterMass_+\")": 60,
+                "(Value=\"BaseNPCAttackRadius_+\")": 400,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 33,
+                "(Value=\"BaseImmobiliseResistance_%\")": 33,
+                "(Value=\"BaseMovementSpeed_+\")": 400,
+                "(Value=\"BasePoisonDamage_+\")": 25,
+                "(Value=\"BaseAttacksCauseSlow_%\")": 10,
+                "(Value=\"BaseMaximumHealth_+\")": 25,
+                "(Value=\"BaseAttacksCausePoison_%\")": 75,
+                "(Value=\"BasePoisonDamageResistance_%\")": 100,
+                "(Value=\"BaseElectricDamageResistance_%\")": -100
+            },
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_DragonFlyGeothermalMeleeDamage.C_DragonFlyGeothermalMeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
+        },
+        {
+            "Name": "Juvenile_Stomper",
+            "Base": {
+                "(Value=\"BaseMovementSpeed_+\")": 144,
+                "(Value=\"BaseSwimSpeed_+\")": 125,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 3,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseCharacterMass_+\")": 75,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseMaximumHealth_+\")": 150,
+                "(Value=\"BaseGOAPActionWanderMinDistance_+\")": 250,
+                "(Value=\"BaseGOAPActionWanderMaxDistance_+\")": 850,
+                "(Value=\"BaseMaximumFood_+\")": 100,
+                "(Value=\"BaseMaximumWater_+\")": 100,
+                "(Value=\"BaseFoodConsumptionPerHour_+\")": 1200,
+                "(Value=\"BaseWaterConsumptionPerHour_+\")": 0
+            },
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_GenericExperience.C_GenericExperience'"
+        },
+        {
+            "Name": "Kangaroo_Jungle",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 300,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 9000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 10500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 4500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 4500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 500,
+                "(Value=\"BaseCharacterMass_+\")": 100,
+                "(Value=\"BaseNPCAttackRadius_+\")": 250,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 10,
+                "(Value=\"BaseImmobiliseResistance_%\")": 10,
+                "(Value=\"BaseMovementSpeed_+\")": 90,
+                "(Value=\"NPCRunningAttackRequiresSimilarDirection_?\")": 1
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_KangarooJungleHealth.C_KangarooJungleHealth'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_KangarooJungleMeleeDamage.C_KangarooJungleMeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
+        },
+        {
+            "Name": "Artillery_Creature",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 300,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 50,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 6000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 6750,
                 "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
                 "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
                 "(Value=\"BaseCharacterMass_+\")": 1000,
-                "(Value=\"BaseNPCAttackRadius_+\")": 2250,
+                "(Value=\"BaseNPCAttackRadius_+\")": 650,
                 "(Value=\"CanNPCDamageDurableActors_?\")": 1,
                 "(Value=\"CanNPCDamageVoxels_?\")": 1,
                 "(Value=\"BaseMiningRadius_+\")": 100,
                 "(Value=\"BaseHealthRegenDelay_+\")": 2,
-                "(Value=\"BaseSlowResistance_%\")": 100,
-                "(Value=\"BaseImmobiliseResistance_%\")": 33,
-                "(Value=\"BaseMovementSpeed_+\")": 250,
-                "(Value=\"BaseLaserDamageResistance_+%\")": -50,
-                "(Value=\"BaseMeleeDamageAgainstBuildings_+%\")": 500,
-                "(Value=\"BaseProjectileDamageAgainstBuildings_+%\")": 500
+                "(Value=\"BaseSlowResistance_%\")": 75,
+                "(Value=\"BaseImmobiliseResistance_%\")": 100,
+                "(Value=\"BaseMovementSpeed_+\")": 80,
+                "(Value=\"BaseExplosiveDamageResistance_%\")": -50,
+                "(Value=\"BaseAttacksCauseBluntTrauma_%\")": 75,
+                "(Value=\"BaseProjectileDamageResistance_+%\")": 50,
+                "(Value=\"BaseProjectileDamageResistance_%\")": 25,
+                "(Value=\"\")": 0
             },
-            "Health": "CurveFloat'/Game/Data/AI/Curves/C_GroundDragonHealth.C_GroundDragonHealth'",
-            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_GroundDragonMeleeDamage.C_GroundDragonMeleeDamage'",
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_ArtilleryCreatureHealth.C_ArtilleryCreatureHealth'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_ArtilleryCreatureMeleeDamage.C_ArtilleryCreatureMeleeDamage'",
             "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
+        },
+        {
+            "Name": "Kangaroo_Arctic",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 300,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 9000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 10500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 4500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 4500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 500,
+                "(Value=\"BaseCharacterMass_+\")": 100,
+                "(Value=\"BaseNPCAttackRadius_+\")": 250,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 10,
+                "(Value=\"BaseImmobiliseResistance_%\")": 10,
+                "(Value=\"BaseMovementSpeed_+\")": 90,
+                "(Value=\"NPCRunningAttackRequiresSimilarDirection_?\")": 1
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_KangarooArcticHealth.C_KangarooArcticHealth'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_KangarooArcticMeleeDamage.C_KangarooArcticMeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'"
+        },
+        {
+            "Name": "Mount_Bear",
+            "Base": {
+                "(Value=\"BaseMovementSpeed_+\")": 200,
+                "(Value=\"BaseSwimSpeed_+\")": 300,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 30,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseCharacterMass_+\")": 500,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseNPCAttackRadius_+\")": 500,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"BaseNPCMinTargetDistanceForCharge_+\")": 300,
+                "(Value=\"BaseNPCMaxTargetDistanceForCharge_+\")": 1500,
+                "(Value=\"BaseNPCChargeAttackCooldown_+\")": 10,
+                "(Value=\"CanNPCDamageVoxels_?\")": 0,
+                "(Value=\"BaseMiningRadius_+\")": 0,
+                "(Value=\"BaseStaminaRegenPerMinute_+\")": 1600,
+                "(Value=\"BaseStaminaRegenFromEmptyDelay_+\")": 6000,
+                "(Value=\"BaseStaminaRegenDelay_+\")": 3000,
+                "(Value=\"BaseWeightCapacity_+\")": 300,
+                "(Value=\"BaseMaximumOxygen_+\")": 300,
+                "(Value=\"BaseMaximumFood_+\")": 300,
+                "(Value=\"BaseMaximumWater_+\")": 300,
+                "(Value=\"BaseStaminaConsumed_+%\")": 0,
+                "(Value=\"BaseFoodConsumptionPerHour_+\")": 240,
+                "(Value=\"BaseWaterConsumptionPerHour_+\")": 120,
+                "(Value=\"BaseOxygenConsumptionPerHour_+\")": 0,
+                "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BaseMountCargoSlots_+\")": 4,
+                "(Value=\"BasePhysicalDamageResistance_%\")": 40,
+                "(Value=\"BaseMaximumStomachFullness_+\")": 2,
+                "(Value=\"BaseFallDamageResistance_%\")": 15,
+                "(Value=\"BaseCartActiveMovementSpeed_+%\")": -15,
+                "(Value=\"BaseFireDamageResistance_%\")": 40,
+                "(Value=\"BaseFrostDamageResistance_%\")": 40,
+                "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
+                "(Value=\"BasePoisonDamageResistance_%\")": 40
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_Mount_Bear_Health.C_Mount_Bear_Health'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_Mount_Bear_MeleeDamage.C_Mount_Bear_MeleeDamage'",
+            "CustomStats": [
+                {
+                    "Stat": {
+                        "Value": "BaseMaximumStamina_+"
+                    },
+                    "Curve": "CurveFloat'/Game/Data/AI/Curves/C_Mount_Buffalo_Stamina.C_Mount_Buffalo_Stamina'"
+                }
+            ],
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_GenericExperience.C_GenericExperience'"
         }
     ]
 }

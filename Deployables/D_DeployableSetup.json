@@ -591,7 +591,8 @@
             "SupportsCustomRotation": false,
             "SnapBehaviour": "WorldAndSnap",
             "SnapActorTags": [
-                "Building_Stairs"
+                "Building_Stairs",
+                "BuildableRamp"
             ],
             "SnapSocketsOrTags": [
                 "RailingSocket1",
@@ -658,7 +659,8 @@
             "SupportsCustomRotation": false,
             "SnapBehaviour": "WorldAndSnap",
             "SnapActorTags": [
-                "Building_Stairs"
+                "Building_Stairs",
+                "BuildableRamp"
             ],
             "SnapSocketsOrTags": [
                 "RailingSocket1",
@@ -1871,7 +1873,8 @@
             "SupportsCustomRotation": false,
             "SnapBehaviour": "WorldAndSnap",
             "SnapActorTags": [
-                "Building_Stairs"
+                "Building_Stairs",
+                "BuildableRamp"
             ],
             "SnapSocketsOrTags": [
                 "RailingSocket1",
@@ -1938,7 +1941,8 @@
             "SupportsCustomRotation": false,
             "SnapBehaviour": "WorldAndSnap",
             "SnapActorTags": [
-                "Building_Stairs"
+                "Building_Stairs",
+                "BuildableRamp"
             ],
             "SnapSocketsOrTags": [
                 "RailingSocket1",
@@ -2005,7 +2009,8 @@
             "SupportsCustomRotation": false,
             "SnapBehaviour": "WorldAndSnap",
             "SnapActorTags": [
-                "Building_Stairs"
+                "Building_Stairs",
+                "BuildableRamp"
             ],
             "SnapSocketsOrTags": [
                 "RailingSocket1",
@@ -2072,7 +2077,8 @@
             "SupportsCustomRotation": false,
             "SnapBehaviour": "WorldAndSnap",
             "SnapActorTags": [
-                "Building_Stairs"
+                "Building_Stairs",
+                "BuildableRamp"
             ],
             "SnapSocketsOrTags": [
                 "RailingSocket1",
@@ -3154,7 +3160,8 @@
             "SupportsCustomRotation": false,
             "SnapBehaviour": "WorldAndSnap",
             "SnapActorTags": [
-                "Building_Stairs"
+                "Building_Stairs",
+                "BuildableRamp"
             ],
             "SnapSocketsOrTags": [
                 "RailingSocket1",
@@ -5920,9 +5927,9 @@
             }
         },
         {
-            "Name": "Smoker_T4",
-            "DeployableBlueprint": "/Game/BP/Objects/World/Items/Deployables/Cooking/BP_Smoker_T4.BP_Smoker_T4_C",
-            "PreviewStaticMesh": "/Game/ASS/DEP/DEP_Roaster_T4/SM_DEP_Roaster_T4.SM_DEP_Roaster_T4",
+            "Name": "Roaster",
+            "DeployableBlueprint": "/Game/BP/Objects/World/Items/Deployables/Cooking/BP_Roaster.BP_Roaster_C",
+            "PreviewStaticMesh": "/Game/ASS/DEP/DEP_Roaster_T4/SM_DEP_Roaster_T4_V2.SM_DEP_Roaster_T4_V2",
             "DeployedSound": "/Game/FMOD/Events/SFX/D_Buildables/SFX_BLD_METAL.SFX_BLD_METAL",
             "SnapToSurfaceNormal": false,
             "DeployCollisionExtentOffset": {
@@ -10020,7 +10027,8 @@
             "SupportsCustomRotation": false,
             "SnapBehaviour": "WorldAndSnap",
             "SnapActorTags": [
-                "Building_Stairs"
+                "Building_Stairs",
+                "BuildableRamp"
             ],
             "SnapSocketsOrTags": [
                 "RailingSocket1",
@@ -15768,9 +15776,12 @@
             "PreviewStaticMesh": "/Game/ASS/DPS/SM_DPS_SML_Dropship_Full_V2.SM_DPS_SML_Dropship_Full_V2",
             "DeployedSound": "/Game/FMOD/Events/SFX/D_Deployables/SFX_DEPLOY_ITEM.SFX_DEPLOY_ITEM",
             "SupportsCustomRotation": false,
-            "WorldPlacementType": "WallPlacement",
-            "bCanAffectNavigation": false,
-            "MaxRestackingAmount": -1
+            "MaxRestackingAmount": -1,
+            "DeployCollisionExtentOffset": {
+                "X": -500,
+                "Y": -500,
+                "Z": -500
+            }
         },
         {
             "Name": "Prop_Enzyme_PropagationUnit",
@@ -15902,7 +15913,7 @@
             "DeployableBlueprint": "/Game/BP/Objects/World/Items/Deployables/Containers/BP_ArmourStand_T4.BP_ArmourStand_T4_C",
             "DeployableName": "NSLOCTEXT(\"D_DeployableSetup\", \"Armour_Stand_T4-DeployableName\", \"None\")",
             "PreviewStaticMesh": "/Game/ASS/DEP/DEP_Armor_Stand_T4/SM_DEP_Armor_Stand_T4.SM_DEP_Armor_Stand_T4",
-            "DeployedSound": "/Game/FMOD/Events/SFX/D_Deployables/SFX_DEPLOY_HEAVY_WOOD.SFX_DEPLOY_HEAVY_WOOD",
+            "DeployedSound": "/Game/FMOD/Events/SFX/D_Buildables/SFX_DEPLOY_METAL_ITEM.SFX_DEPLOY_METAL_ITEM",
             "SnapToSurfaceNormal": false
         },
         {
@@ -16548,6 +16559,7 @@
         {
             "Name": "Prop_Glass_Display_Cabinet",
             "DeployableBlueprint": "/Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Glass_Display_Cabinet.BP_Prop_Glass_Display_Cabinet_C",
+            "DeployableIcon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/T_ITEM_Prop_Glass_Display_Cabinet_Large.T_ITEM_Prop_Glass_Display_Cabinet_Large",
             "PreviewStaticMesh": "/Game/ASS/DCO/DisplayCase_Large_MetalGlass/SM_DCO_DisplayCase_Large_MetalGlass.SM_DCO_DisplayCase_Large_MetalGlass",
             "DeployedSound": "/Game/FMOD/Events/SFX/D_Deployables/SFX_DEP_GENERIC.SFX_DEP_GENERIC",
             "MaxRestackingAmount": 1
@@ -16555,10 +16567,34 @@
         {
             "Name": "Prop_Glass_Display_Cabinet_Wall",
             "DeployableBlueprint": "/Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Glass_Display_CabinetWall.BP_Prop_Glass_Display_CabinetWall_C",
+            "DeployableIcon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/T_ITEM_Prop_Glass_Display_Cabinet_Wall.T_ITEM_Prop_Glass_Display_Cabinet_Wall",
             "PreviewStaticMesh": "/Game/ASS/DCO/DisplayCase_Wall_MetalGlass/SM_DCO_DisplayCase_Wall_MetalGlass.SM_DCO_DisplayCase_Wall_MetalGlass",
             "DeployedSound": "/Game/FMOD/Events/SFX/D_Deployables/SFX_DEP_GENERIC.SFX_DEP_GENERIC",
             "SupportsCustomRotation": false,
             "WorldPlacementType": "WallPlacement",
+            "MaxRestackingAmount": 1
+        },
+        {
+            "Name": "Arc_Furnace",
+            "DeployableBlueprint": "/Game/BP/Objects/World/Items/Deployables/Furnaces/BP_Arc_Furnace.BP_Arc_Furnace_C",
+            "PreviewStaticMesh": "/Game/ASS/DEP/DEP_Furnace_Electric_Arc/SM_DEP_Furnace_Electric_Arc.SM_DEP_Furnace_Electric_Arc",
+            "DeployedSound": "/Game/FMOD/Events/SFX/D_Buildables/SFX_BLD_METAL.SFX_BLD_METAL",
+            "SnapToSurfaceNormal": false
+        },
+        {
+            "Name": "Workshop_Dehumidifier",
+            "DeployableBlueprint": "/Game/BP/Objects/World/Items/Deployables/Dehumidifier/BP_Workshop_Dehumidifier.BP_Workshop_Dehumidifier_C",
+            "PreviewStaticMesh": "/Game/ASS/DEP/DEP_Hydrozine_Dehumidifier/SM_DEP_Hydrozine_Dehumidifier_Combined.SM_DEP_Hydrozine_Dehumidifier_Combined",
+            "DeployedSound": "/Game/FMOD/Events/SFX/D_Buildables/SFX_BLD_METAL.SFX_BLD_METAL",
+            "SupportsCustomRotation": false,
+            "MaxRestackingAmount": 1
+        },
+        {
+            "Name": "Mission_Animal_Tracker",
+            "DeployableBlueprint": "/Game/BP/Objects/World/Items/Deployables/Missions/BP_Animal_Tracker.BP_Animal_Tracker_C",
+            "PreviewStaticMesh": "/Game/ASS/PRP/PRP_Laptop/SM_PRP_Laptop.SM_PRP_Laptop",
+            "DeployedSound": "/Game/FMOD/Events/SFX/D_Buildables/SFX_BLD_METAL.SFX_BLD_METAL",
+            "SupportsCustomRotation": false,
             "MaxRestackingAmount": 1
         }
     ]
