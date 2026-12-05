@@ -59,7 +59,9 @@
             "Y": 42
         },
         "ColdTemperatureResistance": 0,
-        "HotTemperatureResistance": 0
+        "HotTemperatureResistance": 0,
+        "TradeValueMin": 0,
+        "TradeValueMax": 0
     },
     "Rows": [
         {
@@ -256,7 +258,9 @@
             "MountTalentArchetype": {
                 "RowName": "Creature_Buffalo"
             },
-            "bUseTemperature": true
+            "bUseTemperature": true,
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "Moa",
@@ -458,7 +462,9 @@
             "ComfortableTemperatureRange": {
                 "X": 12,
                 "Y": 52
-            }
+            },
+            "TradeValueMin": 40,
+            "TradeValueMax": 300
         },
         {
             "Name": "Swamp_Bird",
@@ -691,7 +697,9 @@
             "bUseTemperature": true,
             "ComfortableTemperatureRange": {
                 "Y": 35
-            }
+            },
+            "TradeValueMin": 40,
+            "TradeValueMax": 300
         },
         {
             "Name": "SwampQuad",
@@ -753,7 +761,9 @@
             "bUseTemperature": true,
             "ComfortableTemperatureRange": {
                 "Y": 35
-            }
+            },
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "Snow_Striker",
@@ -813,7 +823,9 @@
             "ComfortableTemperatureRange": {
                 "X": -17,
                 "Y": 26
-            }
+            },
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "WoolyZebra",
@@ -875,7 +887,9 @@
             "ComfortableTemperatureRange": {
                 "X": -17,
                 "Y": 26
-            }
+            },
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "Blueback",
@@ -937,7 +951,9 @@
             "bUseTemperature": true,
             "ComfortableTemperatureRange": {
                 "Y": 35
-            }
+            },
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "Horse",
@@ -1004,7 +1020,9 @@
             "ComfortableTemperatureRange": {
                 "X": -8,
                 "Y": 35
-            }
+            },
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "Tusker",
@@ -1189,7 +1207,9 @@
             "ComfortableTemperatureRange": {
                 "X": -17,
                 "Y": 26
-            }
+            },
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "Wolf",
@@ -1384,7 +1404,9 @@
             "bUseTemperature": true,
             "ComfortableTemperatureRange": {
                 "Y": 35
-            }
+            },
+            "TradeValueMin": 30,
+            "TradeValueMax": 200
         },
         {
             "Name": "Snow_Wolf",
@@ -1442,7 +1464,9 @@
             "ComfortableTemperatureRange": {
                 "X": -17,
                 "Y": 26
-            }
+            },
+            "TradeValueMin": 30,
+            "TradeValueMax": 200
         },
         {
             "Name": "Wolf_Desert",
@@ -1499,7 +1523,9 @@
             "ComfortableTemperatureRange": {
                 "X": 12,
                 "Y": 52
-            }
+            },
+            "TradeValueMin": 30,
+            "TradeValueMax": 200
         },
         {
             "Name": "Zebra",
@@ -1565,7 +1591,9 @@
             "ComfortableTemperatureRange": {
                 "X": 12,
                 "Y": 52
-            }
+            },
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "Mini_Hippo",
@@ -1656,7 +1684,9 @@
             },
             "GrowthCurve": {
                 "RowName": "AI_Pets"
-            }
+            },
+            "TradeValueMin": 10,
+            "TradeValueMax": 40
         },
         {
             "Name": "Sheep",
@@ -1705,7 +1735,9 @@
             },
             "GrowthCurve": {
                 "RowName": "AI_Pets"
-            }
+            },
+            "TradeValueMin": 15,
+            "TradeValueMax": 60
         },
         {
             "Name": "Wild_Boar",
@@ -1900,118 +1932,9 @@
             "bUseTemperature": true,
             "ComfortableTemperatureRange": {
                 "Y": 40
-            }
-        },
-        {
-            "Name": "Dog",
-            "AISetup": {
-                "RowName": "Tame_Dog_A1"
             },
-            "Icon": "/Game/Assets/2DArt/UI/Talents/Companion/T_Talent_Base_Dog.T_Talent_Base_Dog",
-            "SupportedCombatStates": [
-                "DoNotEngage",
-                "NeutralEngagement",
-                "AggressiveEngagement"
-            ],
-            "SupportedMovementStates": [
-                "Follow",
-                "IdleWander"
-            ],
-            "Animations": {
-                "(TagName=\"BT.Mount.Animation.IdleStanding\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Sit_Idle_NoHowl_Montage.Wolf_Sit_Idle_NoHowl_Montage",
-                "(TagName=\"BT.Mount.Animation.Rest\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Sleep_Montage.Dog_Sleep_Montage",
-                "(TagName=\"BT.Mount.Animation.Eat\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Dog_Eating_Montage_2.Dog_Eating_Montage_2",
-                "(TagName=\"BT.Mount.Animation.Jump\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Jump_Montage.Wolf_Jump_Montage",
-                "(TagName=\"BT.Mount.Animation.Attack\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Attack_Montage.Dog_Attack_Montage",
-                "(TagName=\"BT.Mount.Animation.Dodge.Backwards\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Hop_Montage.Wolf_Hop_Montage",
-                "(TagName=\"BT.Mount.Animation.Drink\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Drinking_Montage_2.Wolf_Drinking_Montage_2"
-            },
-            "DefaultNames": [
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-0\", \"Lassie\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-1\", \"Beethoven\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-2\", \"Toto\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-3\", \"Scooby\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-4\", \"Astro\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-5\", \"Frank\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-6\", \"Copper\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-7\", \"Laika\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-8\", \"Marley\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-9\", \"Buddy\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-10\", \"Baxter\")",
-                "NSLOCTEXT(\"D_Mounts\", \"Dog-DefaultNames-11\", \"Roberto\")"
-            ],
-            "MapIcon": {
-                "RowName": "Mount"
-            },
-            "RelativeFeetOffset": {
-                "X": -10,
-                "Y": -17.5,
-                "Z": 10
-            },
-            "MountTalentArchetype": {
-                "RowName": "Creature_Dog"
-            },
-            "GrowthCurve": {
-                "RowName": "AI_Pets"
-            },
-            "bUseTemperature": true,
-            "ComfortableTemperatureRange": {
-                "Y": 35
-            }
-        },
-        {
-            "Name": "DogSmall",
-            "AISetup": {
-                "RowName": "Tame_Dog_C1"
-            },
-            "Icon": "/Game/Assets/2DArt/UI/Talents/Companion/T_Talent_Base_Dog.T_Talent_Base_Dog",
-            "SupportedCombatStates": [
-                "DoNotEngage"
-            ],
-            "SupportedMovementStates": [
-                "Follow",
-                "IdleWander"
-            ],
-            "Animations": {
-                "(TagName=\"BT.Mount.Animation.IdleStanding\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Sit_Idle_NoHowl_Montage.Wolf_Sit_Idle_NoHowl_Montage",
-                "(TagName=\"BT.Mount.Animation.Rest\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Sleep_Montage.Dog_Sleep_Montage",
-                "(TagName=\"BT.Mount.Animation.Eat\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Small_Dog_Eating_Montage.Small_Dog_Eating_Montage",
-                "(TagName=\"BT.Mount.Animation.Jump\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Jump_Montage.Wolf_Jump_Montage",
-                "(TagName=\"BT.Mount.Animation.Attack\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Attack_Montage.Wolf_Attack_Montage",
-                "(TagName=\"BT.Mount.Animation.Dodge.Backwards\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Hop_Montage.Wolf_Hop_Montage",
-                "(TagName=\"BT.Mount.Animation.Drink\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Small_Dog_Drinking_Montage_3.Small_Dog_Drinking_Montage_3"
-            },
-            "DefaultNames": [
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-0\", \"Lassie\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-1\", \"Beethoven\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-2\", \"Toto\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-3\", \"Scooby\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-4\", \"Astro\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-5\", \"Frank\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-6\", \"Copper\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-7\", \"Laika\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-8\", \"Marley\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-9\", \"Buddy\")",
-                "NSLOCTEXT(\"D_Mounts\", \"DogSmall-DefaultNames-10\", \"Baxter\")"
-            ],
-            "MapIcon": {
-                "RowName": "Mount"
-            },
-            "RelativeFeetOffset": {
-                "X": -10,
-                "Y": -17.5,
-                "Z": 10
-            },
-            "MountTalentArchetype": {
-                "RowName": "Creature_Dog"
-            },
-            "GrowthCurve": {
-                "RowName": "AI_Pets"
-            },
-            "bUseTemperature": true,
-            "ComfortableTemperatureRange": {
-                "Y": 35
-            }
+            "TradeValueMin": 25,
+            "TradeValueMax": 160
         },
         {
             "Name": "Cat",
@@ -2062,7 +1985,9 @@
             },
             "GrowthCurve": {
                 "RowName": "AI_Pets"
-            }
+            },
+            "TradeValueMin": 25,
+            "TradeValueMax": 250
         },
         {
             "Name": "Horse_Standard",
@@ -2129,7 +2054,9 @@
             "ComfortableTemperatureRange": {
                 "X": -8,
                 "Y": 35
-            }
+            },
+            "TradeValueMin": 25,
+            "TradeValueMax": 250
         },
         {
             "Name": "Arctic_moa",
@@ -2193,7 +2120,9 @@
             "ComfortableTemperatureRange": {
                 "X": -17,
                 "Y": 26
-            }
+            },
+            "TradeValueMin": 40,
+            "TradeValueMax": 300
         },
         {
             "Name": "Cow",
@@ -2240,7 +2169,9 @@
             },
             "GrowthCurve": {
                 "RowName": "AI_Pets"
-            }
+            },
+            "TradeValueMin": 20,
+            "TradeValueMax": 90
         },
         {
             "Name": "Bull",
@@ -2300,7 +2231,9 @@
             "MountTalentArchetype": {
                 "RowName": "Creature_Bull"
             },
-            "bUseTemperature": true
+            "bUseTemperature": true,
+            "TradeValueMin": 50,
+            "TradeValueMax": 400
         },
         {
             "Name": "Rooster",
@@ -2349,7 +2282,9 @@
             },
             "GrowthCurve": {
                 "RowName": "AI_Pets"
-            }
+            },
+            "TradeValueMin": 10,
+            "TradeValueMax": 40
         },
         {
             "Name": "Ram",
@@ -2398,7 +2333,9 @@
             },
             "GrowthCurve": {
                 "RowName": "AI_Pets"
-            }
+            },
+            "TradeValueMin": 15,
+            "TradeValueMax": 60
         },
         {
             "Name": "Chew",
@@ -2461,6 +2398,8 @@
                 "X": 12,
                 "Y": 52
             },
+            "TradeValueMin": 60,
+            "TradeValueMax": 450,
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -2670,6 +2609,8 @@
                 "X": 12,
                 "Y": 52
             },
+            "TradeValueMin": 70,
+            "TradeValueMax": 500,
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -2879,6 +2820,8 @@
                 "X": 12,
                 "Y": 52
             },
+            "TradeValueMin": 70,
+            "TradeValueMax": 500,
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -3121,6 +3064,8 @@
                 "X": -17,
                 "Y": 26
             },
+            "TradeValueMin": 70,
+            "TradeValueMax": 500,
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -3304,6 +3249,8 @@
                 "X": -10,
                 "Y": 25
             },
+            "TradeValueMin": 40,
+            "TradeValueMax": 250,
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -3471,6 +3418,8 @@
                 "X": -10,
                 "Y": 25
             },
+            "TradeValueMin": 40,
+            "TradeValueMax": 250,
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -3680,6 +3629,8 @@
                 "X": -17,
                 "Y": 26
             },
+            "TradeValueMin": 30,
+            "TradeValueMax": 200,
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
@@ -3711,7 +3662,7 @@
                     "Weighting": 2000
                 },
                 {
-                    "bCanBeSelected": false,
+                    "bCanBeSelected": true,
                     "bCanBeSelectedByForcedEvolution": false,
                     "MeshMaterials": {
                         "0": "/Game/ASS/CRE/Mammoth/M_CRE_Mammoth_Arctic_VarA.M_CRE_Mammoth_Arctic_VarA"
@@ -3728,7 +3679,7 @@
                     "Weighting": 50
                 },
                 {
-                    "bCanBeSelected": false,
+                    "bCanBeSelected": true,
                     "bCanBeSelectedByForcedEvolution": false,
                     "MeshMaterials": {
                         "0": "/Game/ASS/CRE/Mammoth/M_CRE_Mammoth_Arctic_VarB.M_CRE_Mammoth_Arctic_VarB"
@@ -3745,7 +3696,7 @@
                     "Weighting": 50
                 },
                 {
-                    "bCanBeSelected": false,
+                    "bCanBeSelected": true,
                     "bCanBeSelectedByForcedEvolution": false,
                     "MeshMaterials": {
                         "0": "/Game/ASS/CRE/Mammoth/M_CRE_Mammoth_Arctic_VarC.M_CRE_Mammoth_Arctic_VarC"
@@ -3762,7 +3713,7 @@
                     "Weighting": 50
                 },
                 {
-                    "bCanBeSelected": false,
+                    "bCanBeSelected": true,
                     "bCanBeSelectedByForcedEvolution": false,
                     "MeshMaterials": {
                         "0": "/Game/ASS/CRE/Mammoth/M_CRE_Mammoth_Arctic_VarD.M_CRE_Mammoth_Arctic_VarD"
@@ -3779,7 +3730,7 @@
                     "Weighting": 50
                 },
                 {
-                    "bCanBeSelected": false,
+                    "bCanBeSelected": true,
                     "bCanBeSelectedByForcedEvolution": false,
                     "MeshMaterials": {
                         "0": "/Game/ASS/CRE/Mammoth/M_CRE_Mammoth_Arctic_VarE.M_CRE_Mammoth_Arctic_VarE"
@@ -3796,7 +3747,7 @@
                     "Weighting": 50
                 },
                 {
-                    "bCanBeSelected": false,
+                    "bCanBeSelected": true,
                     "bCanBeSelectedByForcedEvolution": false,
                     "MeshMaterials": {
                         "0": "/Game/ASS/CRE/Mammoth/M_CRE_Mammoth_Arctic_VarF.M_CRE_Mammoth_Arctic_VarF"
@@ -3813,7 +3764,7 @@
                     "Weighting": 50
                 },
                 {
-                    "bCanBeSelected": false,
+                    "bCanBeSelected": true,
                     "bCanBeSelectedByForcedEvolution": false,
                     "MeshMaterials": {
                         "0": "/Game/ASS/CRE/Mammoth/M_CRE_Mammoth_Arctic_LegendaryA.M_CRE_Mammoth_Arctic_LegendaryA"
@@ -3880,7 +3831,9 @@
             "ComfortableTemperatureRange": {
                 "X": -20,
                 "Y": 25
-            }
+            },
+            "TradeValueMin": 80,
+            "TradeValueMax": 500
         },
         {
             "Name": "Pig",
@@ -3929,7 +3882,9 @@
             },
             "GrowthCurve": {
                 "RowName": "AI_Pets"
-            }
+            },
+            "TradeValueMin": 20,
+            "TradeValueMax": 90
         },
         {
             "Name": "SpeederBike",
@@ -4039,7 +3994,357 @@
             "bUseTemperature": true,
             "ComfortableTemperatureRange": {
                 "Y": 35
-            }
+            },
+            "TradeValueMin": 30,
+            "TradeValueMax": 200
+        },
+        {
+            "Name": "Dog_A",
+            "AISetup": {
+                "RowName": "Tame_Dog_A1"
+            },
+            "Icon": "/Game/Assets/2DArt/UI/Talents/Companion/T_Talent_Base_Dog.T_Talent_Base_Dog",
+            "SupportedCombatStates": [
+                "DoNotEngage",
+                "NeutralEngagement",
+                "AggressiveEngagement"
+            ],
+            "SupportedMovementStates": [
+                "Follow",
+                "IdleWander"
+            ],
+            "Animations": {
+                "(TagName=\"BT.Mount.Animation.IdleStanding\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Sit_Idle_NoHowl_Montage.Wolf_Sit_Idle_NoHowl_Montage",
+                "(TagName=\"BT.Mount.Animation.Rest\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Sleep_Montage.Dog_Sleep_Montage",
+                "(TagName=\"BT.Mount.Animation.Eat\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Dog_Eating_Montage_2.Dog_Eating_Montage_2",
+                "(TagName=\"BT.Mount.Animation.Jump\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Jump_Montage.Wolf_Jump_Montage",
+                "(TagName=\"BT.Mount.Animation.Attack\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Attack_Montage.Dog_Attack_Montage",
+                "(TagName=\"BT.Mount.Animation.Dodge.Backwards\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Hop_Montage.Wolf_Hop_Montage",
+                "(TagName=\"BT.Mount.Animation.Drink\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Drinking_Montage_2.Wolf_Drinking_Montage_2"
+            },
+            "DefaultNames": [
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-0\", \"Lassie\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-1\", \"Beethoven\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-2\", \"Toto\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-3\", \"Scooby\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-4\", \"Astro\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-5\", \"Frank\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-6\", \"Copper\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-7\", \"Laika\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-8\", \"Marley\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-9\", \"Buddy\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-10\", \"Baxter\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_A-DefaultNames-11\", \"Roberto\")"
+            ],
+            "MapIcon": {
+                "RowName": "Mount"
+            },
+            "RelativeFeetOffset": {
+                "X": -10,
+                "Y": -17.5,
+                "Z": 10
+            },
+            "MountTalentArchetype": {
+                "RowName": "Creature_Dog"
+            },
+            "GrowthCurve": {
+                "RowName": "AI_Pets"
+            },
+            "bUseTemperature": true,
+            "ComfortableTemperatureRange": {
+                "Y": 35
+            },
+            "TradeValueMin": 25,
+            "TradeValueMax": 250
+        },
+        {
+            "Name": "Dog_B",
+            "AISetup": {
+                "RowName": "Tame_Dog_B1"
+            },
+            "Icon": "/Game/Assets/2DArt/UI/Talents/Companion/T_Talent_Base_Dog.T_Talent_Base_Dog",
+            "SupportedCombatStates": [
+                "DoNotEngage",
+                "NeutralEngagement",
+                "AggressiveEngagement"
+            ],
+            "SupportedMovementStates": [
+                "Follow",
+                "IdleWander"
+            ],
+            "Animations": {
+                "(TagName=\"BT.Mount.Animation.IdleStanding\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Sit_Idle_NoHowl_Montage.Wolf_Sit_Idle_NoHowl_Montage",
+                "(TagName=\"BT.Mount.Animation.Rest\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Sleep_Montage.Dog_Sleep_Montage",
+                "(TagName=\"BT.Mount.Animation.Eat\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Dog_Eating_Montage_2.Dog_Eating_Montage_2",
+                "(TagName=\"BT.Mount.Animation.Jump\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Jump_Montage.Wolf_Jump_Montage",
+                "(TagName=\"BT.Mount.Animation.Attack\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Attack_Montage.Dog_Attack_Montage",
+                "(TagName=\"BT.Mount.Animation.Dodge.Backwards\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Hop_Montage.Wolf_Hop_Montage",
+                "(TagName=\"BT.Mount.Animation.Drink\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Drinking_Montage_2.Wolf_Drinking_Montage_2"
+            },
+            "DefaultNames": [
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-0\", \"Lassie\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-1\", \"Beethoven\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-2\", \"Toto\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-3\", \"Scooby\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-4\", \"Astro\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-5\", \"Frank\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-6\", \"Copper\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-7\", \"Laika\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-8\", \"Marley\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-9\", \"Buddy\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-10\", \"Baxter\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_B-DefaultNames-11\", \"Roberto\")"
+            ],
+            "MapIcon": {
+                "RowName": "Mount"
+            },
+            "RelativeFeetOffset": {
+                "X": -10,
+                "Y": -17.5,
+                "Z": 10
+            },
+            "MountTalentArchetype": {
+                "RowName": "Creature_Dog"
+            },
+            "GrowthCurve": {
+                "RowName": "AI_Pets"
+            },
+            "bUseTemperature": true,
+            "ComfortableTemperatureRange": {
+                "Y": 35
+            },
+            "TradeValueMin": 25,
+            "TradeValueMax": 250
+        },
+        {
+            "Name": "Dog_C",
+            "AISetup": {
+                "RowName": "Tame_Dog_C1"
+            },
+            "Icon": "/Game/Assets/2DArt/UI/Talents/Companion/T_Talent_Base_Dog.T_Talent_Base_Dog",
+            "SupportedCombatStates": [
+                "DoNotEngage"
+            ],
+            "SupportedMovementStates": [
+                "Follow",
+                "IdleWander"
+            ],
+            "Animations": {
+                "(TagName=\"BT.Mount.Animation.IdleStanding\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Sit_Idle_NoHowl_Montage.Wolf_Sit_Idle_NoHowl_Montage",
+                "(TagName=\"BT.Mount.Animation.Rest\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Sleep_Montage.Dog_Sleep_Montage",
+                "(TagName=\"BT.Mount.Animation.Eat\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Small_Dog_Eating_Montage.Small_Dog_Eating_Montage",
+                "(TagName=\"BT.Mount.Animation.Jump\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Jump_Montage.Wolf_Jump_Montage",
+                "(TagName=\"BT.Mount.Animation.Attack\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Attack_Montage.Wolf_Attack_Montage",
+                "(TagName=\"BT.Mount.Animation.Dodge.Backwards\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Hop_Montage.Wolf_Hop_Montage",
+                "(TagName=\"BT.Mount.Animation.Drink\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Small_Dog_Drinking_Montage_3.Small_Dog_Drinking_Montage_3"
+            },
+            "DefaultNames": [
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-0\", \"Lassie\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-1\", \"Beethoven\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-2\", \"Toto\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-3\", \"Scooby\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-4\", \"Astro\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-5\", \"Frank\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-6\", \"Copper\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-7\", \"Laika\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-8\", \"Marley\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-9\", \"Buddy\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C-DefaultNames-10\", \"Baxter\")"
+            ],
+            "MapIcon": {
+                "RowName": "Mount"
+            },
+            "RelativeFeetOffset": {
+                "X": -10,
+                "Y": -17.5,
+                "Z": 10
+            },
+            "MountTalentArchetype": {
+                "RowName": "Creature_Dog"
+            },
+            "GrowthCurve": {
+                "RowName": "AI_Pets"
+            },
+            "bUseTemperature": true,
+            "ComfortableTemperatureRange": {
+                "Y": 35
+            },
+            "TradeValueMin": 25,
+            "TradeValueMax": 250
+        },
+        {
+            "Name": "Dog_D",
+            "AISetup": {
+                "RowName": "Tame_Dog_D1"
+            },
+            "Icon": "/Game/Assets/2DArt/UI/Talents/Companion/T_Talent_Base_Dog.T_Talent_Base_Dog",
+            "SupportedCombatStates": [
+                "DoNotEngage",
+                "NeutralEngagement",
+                "AggressiveEngagement"
+            ],
+            "SupportedMovementStates": [
+                "Follow",
+                "IdleWander"
+            ],
+            "Animations": {
+                "(TagName=\"BT.Mount.Animation.IdleStanding\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Sit_Idle_NoHowl_Montage.Wolf_Sit_Idle_NoHowl_Montage",
+                "(TagName=\"BT.Mount.Animation.Rest\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Sleep_Montage.Dog_Sleep_Montage",
+                "(TagName=\"BT.Mount.Animation.Eat\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Dog_Eating_Montage_2.Dog_Eating_Montage_2",
+                "(TagName=\"BT.Mount.Animation.Jump\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Jump_Montage.Wolf_Jump_Montage",
+                "(TagName=\"BT.Mount.Animation.Attack\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Attack_Montage.Dog_Attack_Montage",
+                "(TagName=\"BT.Mount.Animation.Dodge.Backwards\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Hop_Montage.Wolf_Hop_Montage",
+                "(TagName=\"BT.Mount.Animation.Drink\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Drinking_Montage_2.Wolf_Drinking_Montage_2"
+            },
+            "DefaultNames": [
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-0\", \"Lassie\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-1\", \"Beethoven\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-2\", \"Toto\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-3\", \"Scooby\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-4\", \"Astro\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-5\", \"Frank\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-6\", \"Copper\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-7\", \"Laika\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-8\", \"Marley\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-9\", \"Buddy\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-10\", \"Baxter\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_D-DefaultNames-11\", \"Roberto\")"
+            ],
+            "MapIcon": {
+                "RowName": "Mount"
+            },
+            "RelativeFeetOffset": {
+                "X": -10,
+                "Y": -17.5,
+                "Z": 10
+            },
+            "MountTalentArchetype": {
+                "RowName": "Creature_Dog"
+            },
+            "GrowthCurve": {
+                "RowName": "AI_Pets"
+            },
+            "bUseTemperature": true,
+            "ComfortableTemperatureRange": {
+                "Y": 35
+            },
+            "TradeValueMin": 25,
+            "TradeValueMax": 250
+        },
+        {
+            "Name": "Dog_E",
+            "AISetup": {
+                "RowName": "Tame_Dog_E"
+            },
+            "Icon": "/Game/Assets/2DArt/UI/Talents/Companion/T_Talent_Base_Dog.T_Talent_Base_Dog",
+            "SupportedCombatStates": [
+                "DoNotEngage",
+                "NeutralEngagement",
+                "AggressiveEngagement"
+            ],
+            "SupportedMovementStates": [
+                "Follow",
+                "IdleWander"
+            ],
+            "Animations": {
+                "(TagName=\"BT.Mount.Animation.IdleStanding\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Sit_Idle_NoHowl_Montage.Wolf_Sit_Idle_NoHowl_Montage",
+                "(TagName=\"BT.Mount.Animation.Rest\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Sleep_Montage.Dog_Sleep_Montage",
+                "(TagName=\"BT.Mount.Animation.Eat\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Dog_Eating_Montage_2.Dog_Eating_Montage_2",
+                "(TagName=\"BT.Mount.Animation.Jump\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Jump_Montage.Wolf_Jump_Montage",
+                "(TagName=\"BT.Mount.Animation.Attack\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Attack_Montage.Dog_Attack_Montage",
+                "(TagName=\"BT.Mount.Animation.Dodge.Backwards\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Hop_Montage.Wolf_Hop_Montage",
+                "(TagName=\"BT.Mount.Animation.Drink\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Drinking_Montage_2.Wolf_Drinking_Montage_2"
+            },
+            "DefaultNames": [
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-0\", \"Lassie\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-1\", \"Beethoven\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-2\", \"Toto\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-3\", \"Scooby\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-4\", \"Astro\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-5\", \"Frank\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-6\", \"Copper\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-7\", \"Laika\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-8\", \"Marley\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-9\", \"Buddy\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-10\", \"Baxter\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_E-DefaultNames-11\", \"Roberto\")"
+            ],
+            "MapIcon": {
+                "RowName": "Mount"
+            },
+            "RelativeFeetOffset": {
+                "X": -10,
+                "Y": -17.5,
+                "Z": 10
+            },
+            "MountTalentArchetype": {
+                "RowName": "Creature_Dog"
+            },
+            "GrowthCurve": {
+                "RowName": "AI_Pets"
+            },
+            "bUseTemperature": true,
+            "ComfortableTemperatureRange": {
+                "Y": 35
+            },
+            "TradeValueMin": 25,
+            "TradeValueMax": 250
+        },
+        {
+            "Name": "Dog_C2",
+            "AISetup": {
+                "RowName": "Tame_Dog_C2"
+            },
+            "Icon": "/Game/Assets/2DArt/UI/Talents/Companion/T_Talent_Base_Dog.T_Talent_Base_Dog",
+            "SupportedCombatStates": [
+                "DoNotEngage"
+            ],
+            "SupportedMovementStates": [
+                "Follow",
+                "IdleWander"
+            ],
+            "Animations": {
+                "(TagName=\"BT.Mount.Animation.IdleStanding\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Sit_Idle_NoHowl_Montage.Wolf_Sit_Idle_NoHowl_Montage",
+                "(TagName=\"BT.Mount.Animation.Rest\")": "/Game/ASS/CRE/Labrador/Anims/Dog_Sleep_Montage.Dog_Sleep_Montage",
+                "(TagName=\"BT.Mount.Animation.Eat\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Small_Dog_Eating_Montage.Small_Dog_Eating_Montage",
+                "(TagName=\"BT.Mount.Animation.Jump\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Jump_Montage.Wolf_Jump_Montage",
+                "(TagName=\"BT.Mount.Animation.Attack\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Attack_Montage.Wolf_Attack_Montage",
+                "(TagName=\"BT.Mount.Animation.Dodge.Backwards\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Wolf_Hop_Montage.Wolf_Hop_Montage",
+                "(TagName=\"BT.Mount.Animation.Drink\")": "/Game/ThirdPartyAssets/AnimalsVol01/Wolf/Meshes/Animations/Small_Dog_Drinking_Montage_3.Small_Dog_Drinking_Montage_3"
+            },
+            "DefaultNames": [
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-0\", \"Lassie\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-1\", \"Beethoven\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-2\", \"Toto\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-3\", \"Scooby\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-4\", \"Astro\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-5\", \"Frank\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-6\", \"Copper\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-7\", \"Laika\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-8\", \"Marley\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-9\", \"Buddy\")",
+                "NSLOCTEXT(\"D_Mounts\", \"Dog_C2-DefaultNames-10\", \"Baxter\")"
+            ],
+            "MapIcon": {
+                "RowName": "Mount"
+            },
+            "RelativeFeetOffset": {
+                "X": -10,
+                "Y": -17.5,
+                "Z": 10
+            },
+            "MountTalentArchetype": {
+                "RowName": "Creature_Dog"
+            },
+            "GrowthCurve": {
+                "RowName": "AI_Pets"
+            },
+            "bUseTemperature": true,
+            "ComfortableTemperatureRange": {
+                "Y": 35
+            },
+            "TradeValueMin": 25,
+            "TradeValueMax": 250
         }
     ]
 }

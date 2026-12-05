@@ -2131,6 +2131,20 @@
                         "RowName": "None",
                         "DataTableName": "D_Vocalisations"
                     }
+                },
+                "Idle": {
+                    "StateEnteredVocalisation": {
+                        "RowName": "None",
+                        "DataTableName": "D_Vocalisations"
+                    },
+                    "StatePersistentVocalisation": {
+                        "RowName": "BearCubIdle",
+                        "DataTableName": "D_Vocalisations"
+                    },
+                    "StateExitedVocalisation": {
+                        "RowName": "None",
+                        "DataTableName": "D_Vocalisations"
+                    }
                 }
             }
         },
@@ -7798,6 +7812,20 @@
                         "RowName": "None",
                         "DataTableName": "D_Vocalisations"
                     }
+                },
+                "Fleeing": {
+                    "StateEnteredVocalisation": {
+                        "RowName": "None",
+                        "DataTableName": "D_Vocalisations"
+                    },
+                    "StatePersistentVocalisation": {
+                        "RowName": "ElegantHorseFlee",
+                        "DataTableName": "D_Vocalisations"
+                    },
+                    "StateExitedVocalisation": {
+                        "RowName": "None",
+                        "DataTableName": "D_Vocalisations"
+                    }
                 }
             },
             "FootstepMaxDistance": 6000,
@@ -8373,7 +8401,7 @@
         },
         {
             "Name": "TurtlePet",
-            "FootstepSound": "/Game/FMOD/Events/SFX/Creatures/Footsteps/Raccoon/SFX_FOOTSTEP_RACCOON.SFX_FOOTSTEP_RACCOON",
+            "FootstepSound": "/Game/FMOD/Events/SFX/Creatures/Footsteps/SFX_CRE_FOOTSTEPS_LIZARD.SFX_CRE_FOOTSTEPS_LIZARD",
             "FrontFootSocket": "RigLFLeg2",
             "RearFootSocket": "RigTail2",
             "MovementSound": "/Game/FMOD/Events/SFX/Creatures/Movement/Komodo_Dragon/SFX_CRE_FOLIAGE_KOMODO.SFX_CRE_FOLIAGE_KOMODO",
@@ -8408,10 +8436,10 @@
         },
         {
             "Name": "Lizard",
-            "FootstepSound": "/Game/FMOD/Events/SFX/Creatures/Footsteps/SFX_CRE_FOOTSTEPS_HOPPER.SFX_CRE_FOOTSTEPS_HOPPER",
+            "FootstepSound": "/Game/FMOD/Events/SFX/Creatures/Footsteps/SFX_CRE_FOOTSTEPS_LIZARD.SFX_CRE_FOOTSTEPS_LIZARD",
             "FrontFootSocket": "FootstepFront",
             "RearFootSocket": "FootstepBack",
-            "MovementSound": "/Game/FMOD/Events/SFX/Creatures/Movement/Komodo_Dragon/SFX_CRE_FOLIAGE_KOMODO.SFX_CRE_FOLIAGE_KOMODO",
+            "MovementSound": "/Game/FMOD/Events/SFX/Creatures/Movement/SFX_CRE_FOLIAGE_SMALL.SFX_CRE_FOLIAGE_SMALL",
             "DeathCollisionSound": "/Game/FMOD/Events/SFX/Creatures/Movement/SFX_CRE_BODY_FALL_VERY_SMALL.SFX_CRE_BODY_FALL_VERY_SMALL",
             "DeathCollisionSocket": "RigSpine2",
             "WaterDeathSound": "/Game/FMOD/Events/SFX/Creatures/Movement/SFX_CRE_DEATHFALL_WATER_SMALL.SFX_CRE_DEATHFALL_WATER_SMALL",
