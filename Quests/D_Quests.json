@@ -10834,7 +10834,7 @@
         {
             "Name": "GH_RG_D_Cluster_Collect",
             "Class": "/Game/BP/Quests/GreatHunts/Rock_Golem/GH_RG_D/BPQ_GH_RG_D_Cluster_Collect.BPQ_GH_RG_D_Cluster_Collect_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_D_Cluster_Collect-Description\", \"Pickup an Exotic Shard From the Cluster\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"GH_RG_D_Cluster_Collect-Description\", \"Pick up an Exotic Shard From the Cluster\")",
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "GreatHunts"
@@ -12006,7 +12006,7 @@
         {
             "Name": "PRO_D_Recovery_Aid_Repair",
             "Class": "/Game/BP/Quests/Prometheus/D/Recovery/BPQ_PRO_D_Recovery_Aid_Repair.BPQ_PRO_D_Recovery_Aid_Repair_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Aid_Repair-Description\", \"Craft & Deliver Parts to the Trucks Engine\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Aid_Repair-Description\", \"Craft & Deliver Parts to the Truck\\'s Engine\")"
         },
         {
             "Name": "PRO_D_Recovery_Aid_Repair_Radiator",
@@ -12021,7 +12021,7 @@
         {
             "Name": "PRO_D_Recovery_Aid_Refill",
             "Class": "/Game/BP/Quests/Prometheus/D/Recovery/BPQ_PRO_D_Recovery_Aid_Refill.BPQ_PRO_D_Recovery_Aid_Refill_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Aid_Refill-Description\", \"Refill the Trucks Resource Tanks\")",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Aid_Refill-Description\", \"Refill the Truck\\'s Resource Tanks\")",
             "InfoText": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Aid_Refill-InfoText\", \"The Portable Water & Biofuel Tanks (Craftable at the Fabricator) may help. \")"
         },
         {
@@ -12037,7 +12037,7 @@
         {
             "Name": "PRO_D_Recovery_Aid_Resupply",
             "Class": "/Game/BP/Quests/Prometheus/D/Recovery/BPQ_PRO_D_Recovery_Aid_Resupply.BPQ_PRO_D_Recovery_Aid_Resupply_C",
-            "Description": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Aid_Resupply-Description\", \"Create & Deliver Equipment to the Trucks Storage\")"
+            "Description": "NSLOCTEXT(\"D_Quests\", \"PRO_D_Recovery_Aid_Resupply-Description\", \"Create & Deliver Equipment to the Truck\\'s Storage\")"
         },
         {
             "Name": "PRO_D_Recovery_Aid_Resupply_Rope",
@@ -22982,6 +22982,316 @@
                 "QuestEnd": {
                     "RowName": "Spelunking_Dead_Prospector",
                     "DataTableName": "D_Dialogue"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife.BPQ_OLY_SQ_Wildlife_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife-Description\", \"UDA AGENT AID (WILDLIFE TRADER)\")",
+            "LocationQuery": {
+                "RowName": "SQ_NPC_RANCHER_CAGE"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Save",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Save.BPQ_OLY_SQ_Wildlife_Save_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Save-Description\", \"Save the Wildlife Trader\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Save_Travel",
+            "Class": "/Game/BP/Quests/Common/BPQ_Travel.BPQ_Travel_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Save_Travel-Description\", \"Travel to the Wildlife Trader\\'s Camp ([Map])\")",
+            "DialogueEvents": {
+                "QuestEnd": {
+                    "RowName": "NPC_PetTrader_BearMission_1",
+                    "DataTableName": "D_Dialogue"
+                }
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Save_Power",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Save_Power.BPQ_OLY_SQ_Wildlife_Save_Power_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Save_Power-Description\", \"Reconnect the Cage Door to the Power Network\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Save_Power-InfoText\", \"Search the Camp for an Electricity Tool\")",
+            "DialogueEvents": {
+                "QuestEnd": {
+                    "RowName": "NPC_PetTrader_BearMission_2",
+                    "DataTableName": "D_Dialogue"
+                }
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Save_Door",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Save_Door.BPQ_OLY_SQ_Wildlife_Save_Door_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Save_Door-Description\", \"Input the Code into the Cage Door ([Interact])\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Save_Door-InfoText\", \"H-O-N-E-Y\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Save_Talk",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Save_Talk.BPQ_OLY_SQ_Wildlife_Save_Talk_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Save_Talk-Description\", \"Talk to Wildlife Trader Mills ([Interact])\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Equipment",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Equipment.BPQ_OLY_SQ_Wildlife_Equipment_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Equipment-Description\", \"Collect Equipment from the Storage Crate\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Equipment-InfoText\", \"The Storage Crate is inside the Cage\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Equipment_Echo",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Equipment_Echo.BPQ_OLY_SQ_Wildlife_Equipment_Echo_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Equipment_Echo-Description\", \"ECHO  Device <Number>({0} / {1})</>\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Equipment_Carriers",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Equipment_Carriers.BPQ_OLY_SQ_Wildlife_Equipment_Carriers_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Equipment_Carriers-Description\", \"Bear Cub Cage <Number>({0} / {1})</>\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Equipment_Saddle",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Equipment_Saddle.BPQ_OLY_SQ_Wildlife_Equipment_Saddle_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Equipment_Saddle-Description\", \"Basic Riding Saddle <Number>({0} / {1})</>\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Locate",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Locate.BPQ_OLY_SQ_Wildlife_Locate_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Locate-Description\", \"Locate the Escaped Bear Cubs\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Locate_Power",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Locate_Power.BPQ_OLY_SQ_Wildlife_Locate_Power_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Locate_Power-Description\", \"Reconnect the Animal Tracker to the Power Network\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Locate_Device",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Locate_Device.BPQ_OLY_SQ_Wildlife_Locate_Device_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Locate_Device-Description\", \"Use the Tracker to find the Bear Cubs ([Interact])\")",
+            "DialogueEvents": {
+                "QuestEnd": {
+                    "RowName": "NPC_PetTrader_BearMission_4",
+                    "DataTableName": "D_Dialogue"
+                }
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo.BPQ_OLY_SQ_Wildlife_Echo_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo-Description\", \"Find the Bears with the ECHO Device\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearA",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearA.BPQ_OLY_SQ_Wildlife_Echo_BearA_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearA-Description\", \"Save TEDDY\")",
+            "LocationQuery": {
+                "RowName": "SQ_NPC_RANCHER_BEAR_A"
+            },
+            "DialogueEvents": {
+                "QuestEnd": {
+                    "RowName": "NPC_PetTrader_BearMission_6",
+                    "DataTableName": "D_Dialogue"
+                }
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearA_Reach",
+            "Class": "/Game/BP/Quests/Common/BPQ_Travel_Tiny.BPQ_Travel_Tiny_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearA_Reach-Description\", \"Build to Reach TEDDY\\'s Location\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearA_Reach-InfoText\", \"Use ladders and ramps to reach TEDDY.\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearA_Collect",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearA_Collect.BPQ_OLY_SQ_Wildlife_Echo_BearA_Collect_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearA_Collect-Description\", \"Collect TEDDY with the Bear Cub Cage\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearA_Collect-InfoText\", \"Focus the Bear Cub Cage on your Hotbar and Interact with TEDDY\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearA_Return",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearA_Return.BPQ_OLY_SQ_Wildlife_Echo_BearA_Return_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearA_Return-Description\", \"Return TEDDY to Wildlife Trader Mills\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearA_Return-InfoText\", \"Access the Wildlife Trader\\'s Inventory to return TEDDY\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearB",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearB.BPQ_OLY_SQ_Wildlife_Echo_BearB_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearB-Description\", \"Save PICKLES\")",
+            "LocationQuery": {
+                "RowName": "SQ_NPC_RANCHER_BEAR_B"
+            },
+            "DialogueEvents": {
+                "QuestEnd": {
+                    "RowName": "NPC_PetTrader_BearMission_8",
+                    "DataTableName": "D_Dialogue"
+                }
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearB_Eliminate",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearB_Eliminate.BPQ_OLY_SQ_Wildlife_Echo_BearB_Eliminate_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearB_Eliminate-Description\", \"Eliminate the <Number>Foster Mother</>\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearB_Collect",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearB_Collect.BPQ_OLY_SQ_Wildlife_Echo_BearB_Collect_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearB_Collect-Description\", \"Collect PICKLES with the Bear Cub Cage\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearB_Collect-InfoText\", \"Focus the Bear Cub Cage on your Hotbar and Interact with PICKLES\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearB_Return",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearB_Return.BPQ_OLY_SQ_Wildlife_Echo_BearB_Return_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearB_Return-Description\", \"Return PICKLES to Wildlife Trader Mills\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearB_Return-InfoText\", \"Access the Wildlife Trader\\'s Inventory to return PICKLES\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearC",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearC.BPQ_OLY_SQ_Wildlife_Echo_BearC_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearC-Description\", \"Save NIBBLES\")",
+            "LocationQuery": {
+                "RowName": "SQ_NPC_RANCHER_BEAR_C"
+            },
+            "DialogueEvents": {
+                "QuestEnd": {
+                    "RowName": "NPC_PetTrader_BearMission_10",
+                    "DataTableName": "D_Dialogue"
+                }
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearC_Break",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearC_Break.BPQ_OLY_SQ_Wildlife_Echo_BearC_Break_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearC_Break-Description\", \"Break the Nearby Wild Beehives <Number>({0} / {1})</>\")",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "OLY_SQ_Wildlife_Echo_BearC_Return",
+            "Class": "/Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearC_Return.BPQ_OLY_SQ_Wildlife_Echo_BearC_Return_C",
+            "Description": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearC_Return-Description\", \"Saddle, Ride & Deliver {0} back to Wildlife Trader Mills\")",
+            "InfoText": "NSLOCTEXT(\"D_Quests\", \"OLY_SQ_Wildlife_Echo_BearC_Return-InfoText\", \"Dismount Near Wildlife Trader Mills\")",
+            "LocationQuery": {
+                "RowName": "SQ_NPC_RANCHER_BEAR_C_DELIVER"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
                 }
             }
         }

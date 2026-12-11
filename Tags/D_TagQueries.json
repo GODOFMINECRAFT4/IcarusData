@@ -5531,6 +5531,9 @@
                     },
                     {
                         "TagName": "Item.Mount.Saddle"
+                    },
+                    {
+                        "TagName": "Item.Mount.Accessory"
                     }
                 ],
                 "QueryTokenStream": [
@@ -5546,11 +5549,12 @@
                     3,
                     4,
                     3,
-                    2,
+                    3,
                     5,
-                    6
+                    6,
+                    7
                 ],
-                "AutoDescription": " ALL(  ANY( Item.Backpack, Item.Upgrade.Vision, FieldGuide.Equipment, Item.Consumable.Water, Item.Shield ),  NONE( Item.Tool.Shovel, Item.Mount.Saddle ) )"
+                "AutoDescription": " ALL(  ANY( Item.Backpack, Item.Upgrade.Vision, FieldGuide.Equipment, Item.Consumable.Water, Item.Shield ),  NONE( Item.Tool.Shovel, Item.Mount.Saddle, Item.Mount.Accessory ) )"
             }
         },
         {
@@ -6634,13 +6638,16 @@
                     },
                     {
                         "TagName": "Item.Mount.Saddle"
+                    },
+                    {
+                        "TagName": "Item.Mount.Accessory"
                     }
                 ],
                 "QueryTokenStream": [
                     0,
                     1,
                     1,
-                    8,
+                    9,
                     0,
                     1,
                     2,
@@ -6648,9 +6655,10 @@
                     4,
                     5,
                     6,
-                    7
+                    7,
+                    8
                 ],
-                "AutoDescription": " ANY( Item.Deployable.TameBed, Item.AnimalFeed, FieldGuide.Husbandry, Item.Meta.Animal, Item.Creature.Bait, Item.Deployable.Tame, Item.Husbandry.Serum, Item.Mount.Saddle )"
+                "AutoDescription": " ANY( Item.Deployable.TameBed, Item.AnimalFeed, FieldGuide.Husbandry, Item.Meta.Animal, Item.Creature.Bait, Item.Deployable.Tame, Item.Husbandry.Serum, Item.Mount.Saddle, Item.Mount.Accessory )"
             }
         },
         {
@@ -11454,6 +11462,79 @@
             }
         },
         {
+            "Name": "Any_Paint",
+            "Query": {
+                "TagDictionary": [
+                    {
+                        "TagName": "Item.Resource.Paint"
+                    }
+                ],
+                "QueryTokenStream": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    0
+                ],
+                "AutoDescription": " ANY( Item.Resource.Paint )"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Any_Accessory",
+            "Query": {
+                "TagDictionary": [
+                    {
+                        "TagName": "Item.Mount.Accessory"
+                    }
+                ],
+                "QueryTokenStream": [
+                    0,
+                    1,
+                    2,
+                    1,
+                    0
+                ],
+                "AutoDescription": " ALL( Item.Mount.Accessory )"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Any_Accessory_Laika",
+            "Query": {
+                "TagDictionary": [
+                    {
+                        "TagName": "Item.Mount.Accessory"
+                    },
+                    {
+                        "TagName": "Item.Mount.Saddle.Laika"
+                    }
+                ],
+                "QueryTokenStream": [
+                    0,
+                    1,
+                    1,
+                    2,
+                    0,
+                    1
+                ],
+                "AutoDescription": " ANY( Item.Mount.Accessory, Item.Mount.Saddle.Laika )"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
             "Name": "Building_Chainlink",
             "Query": {
                 "TagDictionary": [
@@ -11495,6 +11576,42 @@
                     1
                 ],
                 "AutoDescription": " ALL( Traits.Buildable, Building.Glass.Heavy )"
+            }
+        },
+        {
+            "Name": "FieldGuide_Decor_PennedPals",
+            "Query": {
+                "TagDictionary": [
+                    {
+                        "TagName": "Item.Decoration.PennedPals"
+                    }
+                ],
+                "QueryTokenStream": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    0
+                ],
+                "AutoDescription": " ANY( Item.Decoration.PennedPals )"
+            }
+        },
+        {
+            "Name": "Paint_Tools",
+            "Query": {
+                "TagDictionary": [
+                    {
+                        "TagName": "Item.Decoration.Tool"
+                    }
+                ],
+                "QueryTokenStream": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    0
+                ],
+                "AutoDescription": " ANY( Item.Decoration.Tool )"
             }
         }
     ]

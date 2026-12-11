@@ -5159,6 +5159,7 @@
             "PayloadClass": "/Game/BP/Objects/World/Items/BallisticPayloads/BP_Payload_PlantMinion_Ranged_Needles.BP_Payload_PlantMinion_Ranged_Needles_C",
             "PayloadDeploymentType": "OnBounceImmediate",
             "PayloadDeploymentTimerDelay": 1,
+            "TrailParticle": "/Game/Fx/Particles/P_ArrowTrail.P_ArrowTrail",
             "BreakChance": 0,
             "PostDeployLifetime": 0.10000000149011612,
             "AttachOnHit": false,
@@ -5169,8 +5170,8 @@
                 "MinTimeBetweenBounces": 0.30000001192092896
             },
             "AudioData": {
-                "FlySound": "/Game/FMOD/Events/SFX/D_Ballistic/SFX_BALLISTIC_SPEAR_FLY.SFX_BALLISTIC_SPEAR_FLY",
-                "ImpactSound": "/Game/FMOD/Events/SFX/Creatures/Movement/PlantMinions/SFX_CRE_PLANT_MINION_FIRE_BALLISTIC.SFX_CRE_PLANT_MINION_FIRE_BALLISTIC"
+                "FlySound": "/Game/FMOD/Events/SFX/D_Ballistic/SFX_BALLISTIC_NEEDLER_SPIKE.SFX_BALLISTIC_NEEDLER_SPIKE",
+                "ImpactSound": "/Game/FMOD/Events/SFX/Creatures/Movement/PlantMinions/SFX_CRE_PLANT_BALLISTIC_IMPACT.SFX_CRE_PLANT_BALLISTIC_IMPACT"
             },
             "bUseActorPooling": true
         },
@@ -5196,6 +5197,7 @@
                 "MinTimeBetweenBounces": 0.30000001192092896
             },
             "AudioData": {
+                "FlySound": "/Game/FMOD/Events/SFX/D_Ballistic/SFX_CRE_SPORE_TRAVEL_BALLISTIC.SFX_CRE_SPORE_TRAVEL_BALLISTIC",
                 "ImpactSound": "/Game/FMOD/Events/SFX/Creatures/Movement/PlantMinions/SFX_CRE_PLANT_SPORE_IMPACT.SFX_CRE_PLANT_SPORE_IMPACT"
             },
             "bUseActorPooling": true

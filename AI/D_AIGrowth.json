@@ -7639,7 +7639,7 @@
                 "(Value=\"BaseStaminaRegenPerMinute_+\")": 1600,
                 "(Value=\"BaseStaminaRegenFromEmptyDelay_+\")": 6000,
                 "(Value=\"BaseStaminaRegenDelay_+\")": 3000,
-                "(Value=\"BaseWeightCapacity_+\")": 300,
+                "(Value=\"BaseWeightCapacity_+\")": 200,
                 "(Value=\"BaseMaximumOxygen_+\")": 300,
                 "(Value=\"BaseMaximumFood_+\")": 300,
                 "(Value=\"BaseMaximumWater_+\")": 300,
@@ -7649,15 +7649,16 @@
                 "(Value=\"BaseOxygenConsumptionPerHour_+\")": 0,
                 "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
                 "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
-                "(Value=\"BaseMountCargoSlots_+\")": 4,
+                "(Value=\"BaseMountCargoSlots_+\")": 3,
                 "(Value=\"BasePhysicalDamageResistance_%\")": 40,
                 "(Value=\"BaseMaximumStomachFullness_+\")": 2,
                 "(Value=\"BaseFallDamageResistance_%\")": 15,
-                "(Value=\"BaseCartActiveMovementSpeed_+%\")": -15,
                 "(Value=\"BaseFireDamageResistance_%\")": 40,
                 "(Value=\"BaseFrostDamageResistance_%\")": 40,
                 "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
-                "(Value=\"BasePoisonDamageResistance_%\")": 40
+                "(Value=\"BasePoisonDamageResistance_%\")": 40,
+                "(Value=\"IsMountSecondaryAttackDisabledByDefault_?\")": 1,
+                "(Value=\"BaseMountSecondaryAttackCooldown_+\")": 10
             },
             "Health": "CurveFloat'/Game/Data/AI/Curves/C_Mount_Bear_Health.C_Mount_Bear_Health'",
             "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_Mount_Bear_MeleeDamage.C_Mount_Bear_MeleeDamage'",
@@ -7666,10 +7667,203 @@
                     "Stat": {
                         "Value": "BaseMaximumStamina_+"
                     },
-                    "Curve": "CurveFloat'/Game/Data/AI/Curves/C_Mount_Buffalo_Stamina.C_Mount_Buffalo_Stamina'"
+                    "Curve": "CurveFloat'/Game/Data/AI/Curves/C_Mount_Bear_Stamina.C_Mount_Bear_Stamina'"
                 }
             ],
             "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_GenericExperience.C_GenericExperience'"
+        },
+        {
+            "Name": "Tame_Bunny",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 150,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 200,
+                "(Value=\"BaseCharacterMass_+\")": 100,
+                "(Value=\"BaseNPCAttackRadius_+\")": 500,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 10,
+                "(Value=\"BaseImmobiliseResistance_%\")": 10,
+                "(Value=\"BaseMaximumFood_+\")": 100,
+                "(Value=\"BaseMaximumWater_+\")": 100,
+                "(Value=\"BaseFoodConsumptionPerHour_+\")": 120,
+                "(Value=\"BaseWaterConsumptionPerHour_+\")": 60,
+                "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BasePhysicalDamageResistance_%\")": 40,
+                "(Value=\"BaseMaximumStomachFullness_+\")": 2,
+                "(Value=\"BaseNPCMeleeAttacksPerMinute_+\")": 100,
+                "(Value=\"BaseFallDamageResistance_%\")": 40,
+                "(Value=\"BaseFireDamageResistance_%\")": 40,
+                "(Value=\"BaseFrostDamageResistance_%\")": 40,
+                "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
+                "(Value=\"BasePoisonDamageResistance_%\")": 40,
+                "(Value=\"BaseMovementSpeed_+\")": 50
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_Tame_Wolf_Health.C_Tame_Wolf_Health'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_Tame_Wolf_MeleeDamage.C_Tame_Wolf_MeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Tame_Tortoise",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 150,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 200,
+                "(Value=\"BaseCharacterMass_+\")": 100,
+                "(Value=\"BaseNPCAttackRadius_+\")": 500,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 10,
+                "(Value=\"BaseImmobiliseResistance_%\")": 10,
+                "(Value=\"BaseMaximumFood_+\")": 100,
+                "(Value=\"BaseMaximumWater_+\")": 100,
+                "(Value=\"BaseFoodConsumptionPerHour_+\")": 120,
+                "(Value=\"BaseWaterConsumptionPerHour_+\")": 60,
+                "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BasePhysicalDamageResistance_%\")": 40,
+                "(Value=\"BaseMaximumStomachFullness_+\")": 2,
+                "(Value=\"BaseNPCMeleeAttacksPerMinute_+\")": 100,
+                "(Value=\"BaseFallDamageResistance_%\")": 40,
+                "(Value=\"BaseFireDamageResistance_%\")": 40,
+                "(Value=\"BaseFrostDamageResistance_%\")": 40,
+                "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
+                "(Value=\"BasePoisonDamageResistance_%\")": 40,
+                "(Value=\"BaseMovementSpeed_+\")": 20
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_Tame_Wolf_Health.C_Tame_Wolf_Health'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_Tame_Wolf_MeleeDamage.C_Tame_Wolf_MeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Tame_Fox",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 300,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 200,
+                "(Value=\"BaseCharacterMass_+\")": 100,
+                "(Value=\"BaseNPCAttackRadius_+\")": 500,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 10,
+                "(Value=\"BaseImmobiliseResistance_%\")": 10,
+                "(Value=\"BasePoisonDamageResistance_%\")": 40,
+                "(Value=\"BaseMaximumFood_+\")": 200,
+                "(Value=\"BaseMaximumWater_+\")": 200,
+                "(Value=\"BaseFoodConsumptionPerHour_+\")": 120,
+                "(Value=\"BaseWaterConsumptionPerHour_+\")": 60,
+                "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BasePhysicalDamageResistance_%\")": 40,
+                "(Value=\"BaseMaximumStomachFullness_+\")": 2,
+                "(Value=\"BaseNPCMeleeAttacksPerMinute_+\")": 100,
+                "(Value=\"BaseFallDamageResistance_%\")": 40,
+                "(Value=\"BaseMovementSpeed_+\")": 150,
+                "(Value=\"BaseWeightCapacity_+\")": 1000,
+                "(Value=\"BaseFireDamageResistance_%\")": 40,
+                "(Value=\"BaseFrostDamageResistance_%\")": 40,
+                "(Value=\"BaseExplosiveDamageResistance_%\")": 40
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_Tame_Dog_Health.C_Tame_Dog_Health'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_Tame_Dog_MeleeDamage.C_Tame_Dog_MeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Tame_Lizard",
+            "Base": {
+                "(Value=\"BaseSwimSpeed_+\")": 150,
+                "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+                "(Value=\"BaseMinimumFallDamage_%\")": 1,
+                "(Value=\"BaseMaximumFallDamage_%\")": 100,
+                "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+                "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+                "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+                "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+                "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+                "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+                "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+                "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1500,
+                "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 200,
+                "(Value=\"BaseCharacterMass_+\")": 100,
+                "(Value=\"BaseNPCAttackRadius_+\")": 500,
+                "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+                "(Value=\"BaseHealthRegenDelay_+\")": 2,
+                "(Value=\"BaseSlowResistance_%\")": 10,
+                "(Value=\"BaseImmobiliseResistance_%\")": 10,
+                "(Value=\"BaseMaximumFood_+\")": 100,
+                "(Value=\"BaseMaximumWater_+\")": 100,
+                "(Value=\"BaseFoodConsumptionPerHour_+\")": 120,
+                "(Value=\"BaseWaterConsumptionPerHour_+\")": 60,
+                "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
+                "(Value=\"BasePhysicalDamageResistance_%\")": 40,
+                "(Value=\"BaseMaximumStomachFullness_+\")": 2,
+                "(Value=\"BaseNPCMeleeAttacksPerMinute_+\")": 100,
+                "(Value=\"BaseFallDamageResistance_%\")": 40,
+                "(Value=\"BaseFireDamageResistance_%\")": 40,
+                "(Value=\"BaseFrostDamageResistance_%\")": 40,
+                "(Value=\"BaseExplosiveDamageResistance_%\")": 40,
+                "(Value=\"BasePoisonDamageResistance_%\")": 40,
+                "(Value=\"BaseMovementSpeed_+\")": 50
+            },
+            "Health": "CurveFloat'/Game/Data/AI/Curves/C_Tame_Wolf_Health.C_Tame_Wolf_Health'",
+            "MeleeDamage": "CurveFloat'/Game/Data/AI/Curves/C_Tame_Wolf_MeleeDamage.C_Tame_Wolf_MeleeDamage'",
+            "ExperienceMultiplier": "CurveFloat'/Game/Data/AI/C_AggressiveExperience.C_AggressiveExperience'",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
         }
     ]
 }

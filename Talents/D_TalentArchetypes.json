@@ -300,19 +300,6 @@
             "Icon": "/Game/Assets/2DArt/UI/Icons/Icon_Crate.Icon_Crate"
         },
         {
-            "Name": "Workshop_Creatures",
-            "Model": {
-                "RowName": "Workshop"
-            },
-            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Workshop_Creatures-DisplayName\", \"Creatures\")",
-            "Icon": "/Game/Assets/2DArt/UI/Icons/BestiaryTraits/Icon_BestTrait_FollowsParent.Icon_BestTrait_FollowsParent",
-            "Metadata": {
-                "RequiredFeatureLevel": {
-                    "RowName": "Laika"
-                }
-            }
-        },
-        {
             "Name": "Workshop_Creature_Equipment",
             "Model": {
                 "RowName": "Workshop"
@@ -322,6 +309,19 @@
             "Metadata": {
                 "RequiredFeatureLevel": {
                     "RowName": "DangerousHorizons"
+                }
+            }
+        },
+        {
+            "Name": "Workshop_Creatures",
+            "Model": {
+                "RowName": "Workshop"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Workshop_Creatures-DisplayName\", \"Livestock\")",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BestiaryTraits/Icon_BestTrait_FollowsParent.Icon_BestTrait_FollowsParent",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Laika"
                 }
             }
         },
@@ -645,19 +645,6 @@
             }
         },
         {
-            "Name": "Workshop_Biolab",
-            "Model": {
-                "RowName": "Workshop"
-            },
-            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Workshop_Biolab-DisplayName\", \"Norex\")",
-            "Icon": "/Game/Assets/2DArt/UI/Icons/BossMonsters/T_Icon_Workshop_Biolab.T_Icon_Workshop_Biolab",
-            "Metadata": {
-                "RequiredFeatureLevel": {
-                    "RowName": "GreatHunts"
-                }
-            }
-        },
-        {
             "Name": "GreatHunt_Ape",
             "Model": {
                 "RowName": "Great_Hunt"
@@ -830,6 +817,115 @@
             "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Creature_Kiwi-DisplayName\", \"Kiwi\")",
             "BackgroundTexture": "/Game/Assets/2DArt/UI/FieldGuide/Creatures/Conifer/T_Bestiary_Kiwi.T_Bestiary_Kiwi",
             "Icon": "/Game/Assets/2DArt/UI/Icons/BossMonsters/Icon_Wolf.Icon_Wolf"
+        },
+        {
+            "Name": "Creature_Bear",
+            "Model": {
+                "RowName": "Creature"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Creature_Bear-DisplayName\", \"Bear\")",
+            "BackgroundTexture": "/Game/Assets/2DArt/UI/FieldGuide/Creatures/Conifer/T_Bestiary_Bear.T_Bestiary_Bear",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BossMonsters/Icon_Wolf.Icon_Wolf",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Workshop_Tames",
+            "Model": {
+                "RowName": "Workshop"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Workshop_Tames-DisplayName\", \"Mount/Tames\")",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BestiaryTraits/Icon_BestTrait_FollowsParent.Icon_BestTrait_FollowsParent",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Workshop_Pets",
+            "Model": {
+                "RowName": "Workshop"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Workshop_Pets-DisplayName\", \"Pets\")",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BestiaryTraits/Icon_BestTrait_FollowsParent.Icon_BestTrait_FollowsParent",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Creature_Bunny",
+            "Model": {
+                "RowName": "Creature"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Creature_Bunny-DisplayName\", \"Bunny\")",
+            "BackgroundTexture": "/Game/Assets/2DArt/UI/FieldGuide/Creatures/Workshop/T_Bestiary_Bunny.T_Bestiary_Bunny",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BossMonsters/Icon_Wolf.Icon_Wolf",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Creature_Tortoise",
+            "Model": {
+                "RowName": "Creature"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Creature_Tortoise-DisplayName\", \"Tortoise\")",
+            "BackgroundTexture": "/Game/Assets/2DArt/UI/FieldGuide/Creatures/Workshop/T_Bestiary_Tortoise.T_Bestiary_Tortoise",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BossMonsters/Icon_Wolf.Icon_Wolf",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Creature_Fox",
+            "Model": {
+                "RowName": "Creature"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Creature_Fox-DisplayName\", \"Fox\")",
+            "BackgroundTexture": "/Game/Assets/2DArt/UI/FieldGuide/Creatures/Workshop/T_Bestiary_Fox.T_Bestiary_Fox",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BossMonsters/Icon_Wolf.Icon_Wolf",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Creature_Lizard",
+            "Model": {
+                "RowName": "Creature"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Creature_Lizard-DisplayName\", \"Lizard\")",
+            "BackgroundTexture": "/Game/Assets/2DArt/UI/FieldGuide/Creatures/Workshop/T_Bestiary_Lizard.T_Bestiary_Lizard",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BossMonsters/Icon_Wolf.Icon_Wolf",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Workshop_Biolab",
+            "Model": {
+                "RowName": "Workshop"
+            },
+            "DisplayName": "NSLOCTEXT(\"D_TalentArchetypes\", \"Workshop_Biolab-DisplayName\", \"Norex\")",
+            "Icon": "/Game/Assets/2DArt/UI/Icons/BossMonsters/T_Icon_Workshop_Biolab.T_Icon_Workshop_Biolab",
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "GreatHunts"
+                }
+            }
         }
     ]
 }

@@ -27165,6 +27165,7 @@
         {
             "Name": "NPC_PetTrader_BearMission_6",
             "Audio": "/Game/FMOD/Events/Dialogue/SQ_PETTRADER/DIALOGUE_SQ_PETTRADER_MILLS_04.DIALOGUE_SQ_PETTRADER_MILLS_04",
+            "Delay": 1.5,
             "Speaker": {
                 "RowName": "TraderMills"
             },
@@ -27186,6 +27187,7 @@
         {
             "Name": "NPC_PetTrader_BearMission_8",
             "Audio": "/Game/FMOD/Events/Dialogue/SQ_PETTRADER/DIALOGUE_SQ_PETTRADER_MILLS_05.DIALOGUE_SQ_PETTRADER_MILLS_05",
+            "Delay": 1.5,
             "Speaker": {
                 "RowName": "TraderMills"
             },
@@ -27231,8 +27233,33 @@
                 "RowName": "SMPL3"
             },
             "Text": [
-                "NSLOCTEXT(\"D_Dialogue\", \"NPC_PetTrader_BearMission_End-Text-0\", \"Contract parameters fulfilled and mission complete. \")",
-                "NSLOCTEXT(\"D_Dialogue\", \"NPC_PetTrader_BearMission_End-Text-1\", \"For the record, I advise against accepting Mr. Mills\\' employment offer... His benefits package is non-existent. Ready for your next directive.\")"
+                "NSLOCTEXT(\"D_Dialogue\", \"NPC_PetTrader_BearMission_End-Text-0\", \"That\\'s all three accounted for. If you ever get tired of takin\\' orders from those suits up in orbit, there\\'s always a spot by my fire.\")",
+                "NSLOCTEXT(\"D_Dialogue\", \"NPC_PetTrader_BearMission_End-Text-1\", \"Contract parameters fulfilled and mission complete. \")",
+                "NSLOCTEXT(\"D_Dialogue\", \"NPC_PetTrader_BearMission_End-Text-2\", \"For the record, I advise against accepting Mr. Mills\\' employment offer... His benefits package is non-existent. Ready for your next directive.\")"
+            ],
+            "bUseSubtitleOverrides": true,
+            "SubtitleOverrides": [
+                {
+                    "OverrideLength": 0,
+                    "SpeakerOverride": {
+                        "RowName": "TraderMills",
+                        "DataTableName": "D_DialogueSpeaker"
+                    }
+                },
+                {
+                    "OverrideLength": 0,
+                    "SpeakerOverride": {
+                        "RowName": "SMPL3",
+                        "DataTableName": "D_DialogueSpeaker"
+                    }
+                },
+                {
+                    "OverrideLength": 0,
+                    "SpeakerOverride": {
+                        "RowName": "SMPL3",
+                        "DataTableName": "D_DialogueSpeaker"
+                    }
+                }
             ]
         }
     ]

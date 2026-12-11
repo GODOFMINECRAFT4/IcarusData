@@ -8279,6 +8279,66 @@
             "DefaultGoal": {
                 "RowName": "Wander"
             }
+        },
+        {
+            "Name": "Tame_Bunny",
+            "DefaultGoal": {
+                "RowName": "Wander"
+            },
+            "DynamicSubtreeOverrides": {
+                "(TagName=\"BT.Mount.SleepBehaviour\")": "BehaviorTree'/Game/BP/AI/Basic/Mounts/BT_Tame_CatSleep.BT_Tame_CatSleep'",
+                "(TagName=\"BT.Mount.IdleBehaviour\")": "BehaviorTree'/Game/BP/AI/Basic/Mounts/BT_Tame_CatIdle.BT_Tame_CatIdle'"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Tame_Tortoise",
+            "DefaultGoal": {
+                "RowName": "Wander"
+            },
+            "DynamicSubtreeOverrides": {
+                "(TagName=\"BT.Mount.SleepBehaviour\")": "BehaviorTree'/Game/BP/AI/Basic/Mounts/BT_Tame_CatSleep.BT_Tame_CatSleep'",
+                "(TagName=\"BT.Mount.IdleBehaviour\")": "BehaviorTree'/Game/BP/AI/Basic/Mounts/BT_Tame_CatIdle.BT_Tame_CatIdle'"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Tame_Fox",
+            "DefaultGoal": {
+                "RowName": "Wander"
+            },
+            "DynamicSubtreeOverrides": {
+                "(TagName=\"BT.Mount.SleepBehaviour\")": "BehaviorTree'/Game/BP/AI/Basic/Mounts/BT_Tame_CatSleep.BT_Tame_CatSleep'",
+                "(TagName=\"BT.Mount.IdleBehaviour\")": "BehaviorTree'/Game/BP/AI/Basic/Mounts/BT_Tame_DogIdle.BT_Tame_DogIdle'"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Tame_Lizard",
+            "DefaultGoal": {
+                "RowName": "Wander"
+            },
+            "DynamicSubtreeOverrides": {
+                "(TagName=\"BT.Mount.SleepBehaviour\")": "BehaviorTree'/Game/BP/AI/Basic/Mounts/BT_Tame_CatSleep.BT_Tame_CatSleep'",
+                "(TagName=\"BT.Mount.IdleBehaviour\")": "BehaviorTree'/Game/BP/AI/Basic/Mounts/BT_Tame_CatIdle.BT_Tame_CatIdle'"
+            },
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
         }
     ]
 }

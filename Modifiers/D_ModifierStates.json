@@ -340,6 +340,7 @@
             "GrantedStats": {
                 "(Value=\"BaseExperience_+%\")": 100
             },
+            "RemovedOnDeath": false,
             "MergeType": "LongestDuration",
             "bEffectsNPCs": false,
             "SaveToDatabase": false
@@ -17915,6 +17916,104 @@
                 "AutoDescription": " ALL(  ALL( NPC.Behaviour.Agressive ),  NONE( Character.NPC.Boss ) )"
             },
             "bEffectsPlayers": false,
+            "SaveToDatabase": false
+        },
+        {
+            "Name": "GrantedAura_Forager",
+            "ModifierIcon": "Texture2D'/Game/Assets/2DArt/UI/Icons/Icon_MovementSpeed_Aura.Icon_MovementSpeed_Aura'",
+            "Type": "Aura_Positive",
+            "ModifierName": "NSLOCTEXT(\"D_ModifierStates\", \"GrantedAura_Forager-ModifierName\", \"Aura: Forager\")",
+            "ModifierDescription": "NSLOCTEXT(\"D_ModifierStates\", \"GrantedAura_Forager-ModifierDescription\", \"Nearby Allies Gain Increased Foraging Yield\")",
+            "bAura": true,
+            "AuraRange": 2000,
+            "AuraFlags": {
+                "EffectsNPCs": true
+            },
+            "ModifierGrantedByAura": {
+                "RowName": "AuraEffect_Forager"
+            },
+            "Behaviour": "/Game/BP/Behaviours/Modifiers/BP_Modifier_Aura_Base.BP_Modifier_Aura_Base_C",
+            "ShouldTick": true,
+            "ModifierTickRate": 0.5,
+            "RemovedOnDeath": false,
+            "MergeType": "Count",
+            "SaveToDatabase": false
+        },
+        {
+            "Name": "AuraEffect_Forager",
+            "ModifierIcon": "Texture2D'/Game/Assets/2DArt/UI/Icons/Icon_MovementSpeed_Aura.Icon_MovementSpeed_Aura'",
+            "ModifierName": "NSLOCTEXT(\"D_ModifierStates\", \"AuraEffect_Forager-ModifierName\", \"Aura Effect: Forager\")",
+            "ModifierDescription": "NSLOCTEXT(\"D_ModifierStates\", \"AuraEffect_Forager-ModifierDescription\", \"Nearby Allies Gain Increased Foraging Yield\")",
+            "GrantedStats": {
+                "(Value=\"BaseForagingHarvestingRewards_+%\")": 15
+            },
+            "AuraRange": 500,
+            "Behaviour": "/Game/BP/Behaviours/Modifiers/BP_Modifier_Base.BP_Modifier_Base_C",
+            "MergeType": "LongestDuration",
+            "ModifierAllowedQuery": {
+                "TagDictionary": [
+                    {
+                        "TagName": "ModifierState.Aura.ReceivesMedic"
+                    }
+                ],
+                "QueryTokenStream": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    0
+                ],
+                "AutoDescription": " ANY( ModifierState.Aura.ReceivesMedic )"
+            },
+            "SaveToDatabase": false
+        },
+        {
+            "Name": "GrantedAura_Preservation",
+            "ModifierIcon": "Texture2D'/Game/Assets/2DArt/UI/Icons/Icon_MovementSpeed_Aura.Icon_MovementSpeed_Aura'",
+            "Type": "Aura_Positive",
+            "ModifierName": "NSLOCTEXT(\"D_ModifierStates\", \"GrantedAura_Preservation-ModifierName\", \"Aura: Preservation\")",
+            "ModifierDescription": "NSLOCTEXT(\"D_ModifierStates\", \"GrantedAura_Preservation-ModifierDescription\", \"Nearby Allies\\' Food Spoils Slower\")",
+            "bAura": true,
+            "AuraRange": 2000,
+            "AuraFlags": {
+                "EffectsNPCs": true
+            },
+            "ModifierGrantedByAura": {
+                "RowName": "AuraEffect_Preservation"
+            },
+            "Behaviour": "/Game/BP/Behaviours/Modifiers/BP_Modifier_Aura_Base.BP_Modifier_Aura_Base_C",
+            "ShouldTick": true,
+            "ModifierTickRate": 0.5,
+            "RemovedOnDeath": false,
+            "MergeType": "Count",
+            "SaveToDatabase": false
+        },
+        {
+            "Name": "AuraEffect_Preservation",
+            "ModifierIcon": "Texture2D'/Game/Assets/2DArt/UI/Icons/Icon_MovementSpeed_Aura.Icon_MovementSpeed_Aura'",
+            "ModifierName": "NSLOCTEXT(\"D_ModifierStates\", \"AuraEffect_Preservation-ModifierName\", \"Aura Effect: Preservation\")",
+            "ModifierDescription": "NSLOCTEXT(\"D_ModifierStates\", \"AuraEffect_Preservation-ModifierDescription\", \"Nearby Allies\\' Food Spoils Slower\")",
+            "GrantedStats": {
+                "(Value=\"BaseInventorySpoilRate_+%\")": -25
+            },
+            "AuraRange": 500,
+            "Behaviour": "/Game/BP/Behaviours/Modifiers/BP_Modifier_Base.BP_Modifier_Base_C",
+            "MergeType": "LongestDuration",
+            "ModifierAllowedQuery": {
+                "TagDictionary": [
+                    {
+                        "TagName": "ModifierState.Aura.ReceivesMedic"
+                    }
+                ],
+                "QueryTokenStream": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    0
+                ],
+                "AutoDescription": " ANY( ModifierState.Aura.ReceivesMedic )"
+            },
             "SaveToDatabase": false
         }
     ]

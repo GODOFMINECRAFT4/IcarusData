@@ -100,6 +100,38 @@
             "GestationPeriodSeconds": 3000
         },
         {
+            "Name": "Bear_Cub",
+            "TameDurationInSeconds": 900,
+            "DesiredShelterPercentage": 0,
+            "DesiredNutritionPercentage": 25,
+            "ProhibitedTamingModifiers": [
+                {
+                    "RowName": "Wet",
+                    "DataTableName": "D_ModifierStates"
+                },
+                {
+                    "RowName": "Sleepy",
+                    "DataTableName": "D_ModifierStates"
+                }
+            ],
+            "TamedAI": {
+                "RowName": "Mount_Bear"
+            },
+            "MatureCreatureType": {
+                "RowName": "Bear"
+            },
+            "JuvenileCreatureType": {
+                "RowName": "Juvenile_Bear_Cub"
+            },
+            "PercentChanceToSpawnJuvenile": 75,
+            "MaxNearbyAutoSpawnedJuveniles": 5,
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
             "Name": "Horse",
             "TameDurationInSeconds": 900,
             "DesiredShelterPercentage": 0,
@@ -947,6 +979,70 @@
                     "Value": "Tundra"
                 }
             ]
+        },
+        {
+            "Name": "Bunny",
+            "TameDurationInSeconds": 600,
+            "DesiredShelterPercentage": 0,
+            "DesiredNutritionPercentage": 25,
+            "TamedAI": {
+                "RowName": "Tame_Bunny_A1"
+            },
+            "PercentChanceToSpawnJuvenile": 0,
+            "MaxNearbyAutoSpawnedJuveniles": 0,
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Tortoise",
+            "TameDurationInSeconds": 600,
+            "DesiredShelterPercentage": 0,
+            "DesiredNutritionPercentage": 25,
+            "TamedAI": {
+                "RowName": "Tame_Tortoise_A1"
+            },
+            "PercentChanceToSpawnJuvenile": 0,
+            "MaxNearbyAutoSpawnedJuveniles": 0,
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Fox",
+            "TameDurationInSeconds": 600,
+            "DesiredShelterPercentage": 0,
+            "DesiredNutritionPercentage": 25,
+            "TamedAI": {
+                "RowName": "Tame_Fox_A1"
+            },
+            "PercentChanceToSpawnJuvenile": 0,
+            "MaxNearbyAutoSpawnedJuveniles": 0,
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
+        },
+        {
+            "Name": "Lizard",
+            "TameDurationInSeconds": 600,
+            "DesiredShelterPercentage": 0,
+            "DesiredNutritionPercentage": 25,
+            "TamedAI": {
+                "RowName": "Tame_Lizard_A1"
+            },
+            "PercentChanceToSpawnJuvenile": 0,
+            "MaxNearbyAutoSpawnedJuveniles": 0,
+            "Metadata": {
+                "RequiredFeatureLevel": {
+                    "RowName": "Ursa"
+                }
+            }
         }
     ]
 }
