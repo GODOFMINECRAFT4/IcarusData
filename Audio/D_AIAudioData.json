@@ -7365,7 +7365,7 @@
         },
         {
             "Name": "Turtle_Duck",
-            "FootstepSound": "/Game/FMOD/Events/SFX/Creatures/Footsteps/Kea/SFX_FOOTSTEP_KEA.SFX_FOOTSTEP_KEA",
+            "FootstepSound": "/Game/FMOD/Events/SFX/Creatures/Footsteps/Kea/SFX_FOOTSTEP_TURTLEDUCK.SFX_FOOTSTEP_TURTLEDUCK",
             "FrontFootSocket": "RigPelvis",
             "RearFootSocket": "RigPelvis",
             "MovementSound": "/Game/FMOD/Events/SFX/Creatures/Movement/SFX_CRE_FOLIAGE_SMALL.SFX_CRE_FOLIAGE_SMALL",
@@ -7373,6 +7373,15 @@
             "DeathCollisionSocket": "RigPelvis",
             "WaterDeathSound": "/Game/FMOD/Events/SFX/Creatures/Movement/SFX_CRE_DEATHFALL_WATER_SMALL.SFX_CRE_DEATHFALL_WATER_SMALL",
             "VocalisationSocket": "RigNeck",
+            "AttackVocalisation": {
+                "RowName": "TurtleDuckAttack"
+            },
+            "FlinchVocalisation": {
+                "RowName": "TurtleDuckFlinch"
+            },
+            "DeathVocalisation": {
+                "RowName": "TurtleDuckDeath"
+            },
             "StateVocalisations": {
                 "Idle": {
                     "StateEnteredVocalisation": {
@@ -7380,7 +7389,7 @@
                         "DataTableName": "D_Vocalisations"
                     },
                     "StatePersistentVocalisation": {
-                        "RowName": "None",
+                        "RowName": "TurtleDuckBirdIdle",
                         "DataTableName": "D_Vocalisations"
                     },
                     "StateExitedVocalisation": {
@@ -7394,7 +7403,21 @@
                         "DataTableName": "D_Vocalisations"
                     },
                     "StatePersistentVocalisation": {
+                        "RowName": "TurtleDuckBirdIdle",
+                        "DataTableName": "D_Vocalisations"
+                    },
+                    "StateExitedVocalisation": {
                         "RowName": "None",
+                        "DataTableName": "D_Vocalisations"
+                    }
+                },
+                "Attacking": {
+                    "StateEnteredVocalisation": {
+                        "RowName": "None",
+                        "DataTableName": "D_Vocalisations"
+                    },
+                    "StatePersistentVocalisation": {
+                        "RowName": "TurtleDuckAggro",
                         "DataTableName": "D_Vocalisations"
                     },
                     "StateExitedVocalisation": {
